@@ -1,0 +1,5 @@
+task,input,target,evaluation_basis,applicable_data
+Response prediction (R),Learning histories; items; task conditions,Response probability; specific answers; errors,Learners' actual subsequent responses,ASSISTments; EdNet; XES3G5M; Eedi
+Action-conditioned prediction (A),Historical information; instructional actions or task operations; time intervals,Post-action responses or states,Outcomes of observed actions; controlled execution or intervention references,ProgFeed; ASSISTments RCT; CausalML; executable environments
+Multi-step dynamic simulation (T),Initial state; action sequence; temporal conditions,Sequential states and behavioral trajectories,Reference trajectories; state constraints; sequential consistency,InterCode; ScienceWorld; DiscoveryWorld; controlled synthetic data
+Decision value (D),Learning states; candidate actions; instructional objectives,Teaching policy or action sequence,"Independent simulation, reliable off-policy evaluation, or teaching experiments",Controlled simulators; data from instructional experiments with appropriate conditions

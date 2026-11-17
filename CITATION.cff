@@ -1,0 +1,91 @@
+cff-version: 1.2.0
+message: If you use this survey, please cite it as below.
+title: "World Models for Intelligent Education: Prediction, Simulation, and Decision-Making"
+type: report
+license: CC-BY-4.0
+repository-code: https://github.com/your-org/EduWM
+date-released: 2026-11-17
+authors:
+  - family-names: Wei
+    given-names: Jingxuan
+  - family-names: Zhu
+    given-names: Junnan
+  - family-names: Yu
+    given-names: Bihui
+  - family-names: Wu
+    given-names: Xiaoming
+  - family-names: Wang
+    given-names: Jiaxing
+  - family-names: Dai
+    given-names: Xijun
+  - family-names: Zou
+    given-names: Mingqi
+  - family-names: Tian
+    given-names: Lixu
+  - family-names: Liu
+    given-names: Yuwen
+  - family-names: Sun
+    given-names: Linzhuang
+  - family-names: He
+    given-names: Honghao
+  - family-names: Tan
+    given-names: Cheng
+  - family-names: Li
+    given-names: Siyuan
+  - family-names: Xu
+    given-names: Yuhang
+  - family-names: Dong
+    given-names: Jie
+  - family-names: Liao
+    given-names: Yanghaoyu
+  - family-names: Ji
+    given-names: Ruolin
+  - family-names: Tan
+    given-names: Song
+  - family-names: Kong
+    given-names: Hanlin
+preferred-citation:
+  type: report
+  title: "World Models for Intelligent Education: Prediction, Simulation, and Decision-Making"
+  year: 2026
+  institution:
+    name: "Qilu University of Technology (Shandong Academy of Sciences); National Supercomputing Center in Jinan; University of Chinese Academy of Sciences; Tencent"
+  authors:
+    - family-names: Wei
+      given-names: Jingxuan
+    - family-names: Zhu
+      given-names: Junnan
+    - family-names: Yu
+      given-names: Bihui
+    - family-names: Wu
+      given-names: Xiaoming
+    - family-names: Wang
+      given-names: Jiaxing
+    - family-names: Dai
+      given-names: Xijun
+    - family-names: Zou
+      given-names: Mingqi
+    - family-names: Tian
+      given-names: Lixu
+    - family-names: Liu
+      given-names: Yuwen
+    - family-names: Sun
+      given-names: Linzhuang
+    - family-names: He
+      given-names: Honghao
+    - family-names: Tan
+      given-names: Cheng
+    - family-names: Li
+      given-names: Siyuan
+    - family-names: Xu
+      given-names: Yuhang
+    - family-names: Dong
+      given-names: Jie
+    - family-names: Liao
+      given-names: Yanghaoyu
+    - family-names: Ji
+      given-names: Ruolin
+    - family-names: Tan
+      given-names: Song
+    - family-names: Kong
+      given-names: Hanlin

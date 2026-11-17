@@ -1,0 +1,9 @@
+task,metrics,evaluation_focus,experimental_requirements
+R,AUC↑; NLL↓; Brier↓,Response prediction and probability quality,Consistent history inputs and prediction positions
+R,Error match rate↑; task accuracy↑,Specific behaviors and error prediction,Corresponding real responses available
+A,Conditional prediction error↓,Outcomes following given actions,Explicit action types and outcomes
+A,Error in action differences↓,Predicted differences between actions,Controlled reference or suitable experimental evidence
+T,Multi-step state error↓,Sequential prediction accuracy,Explicit horizons and reference states
+T,Trajectory consistency↑; constraint violations↓,State changes and rule consistency,Distinguish open- and closed-loop settings
+D,Cumulative return↑; relative policy value↑,Effectiveness of instructional actions,Independent evaluation environments
+D,Instructional cost↓; learning gain↑,Outcomes and resource consumption,Explicit learning objectives and evaluation conditions
