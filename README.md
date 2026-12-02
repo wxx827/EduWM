@@ -6,7 +6,7 @@ EduWM：教育世界模型——预测、模拟与决策
 
 A curated list of **papers on world models for intelligent education**, covering learning-process prediction, instructional simulation, and instructional decision-making. This list accompanies the technical report *EduWM: Educational World Models for Prediction, Simulation, and Decision-Making*.
 
-[Paper (PDF)](paper/World_Models_for_Intelligent_Education.pdf) · arXiv (link to be added) · [Hugging Face dataset](https://huggingface.co/datasets/wangjiaxing/EduWM) · [EduWM-Bench](benchmark/EduWM-Bench.md) · [References](REFERENCES.md)
+[Paper (PDF)](paper/World_Models_for_Intelligent_Education.pdf) · arXiv (link to be added) · [Hugging Face dataset](https://huggingface.co/datasets/whh827/EduWM) · [EduWM-Bench](benchmark/EduWM-Bench.md) · [References](REFERENCES.md)
 
 #### Contributions are welcome! Please open an [issue](https://github.com/wxx827/EduWM/issues) or a [pull request](https://github.com/wxx827/EduWM/pulls) to add a paper or correct an entry.
 
