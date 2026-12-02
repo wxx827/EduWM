@@ -80,41 +80,41 @@ Entries follow the comparison tables of the paper. Years and descriptions are as
 
 #### Probabilistic models and cognitive diagnosis
 
-* **`BKT`**, Skill mastery probabilities and learning changes. **`UMUAI 1994`**. [[Paper](https://doi.org/10.1007/BF01099821)]
-* **`G-DINA`**, Combinations of cognitive attributes and response performance. **`Psychometrika 2011`**. [[Paper](https://doi.org/10.1007/s11336-011-9207-7)]
-* **`NeuralCD`**, Knowledge-concept mastery and response relationships. **`AAAI 2020`**. [[Paper](https://doi.org/10.1609/aaai.v34i04.6080)]
+* **`BKT`**, Knowledge tracing: Modeling the acquisition of procedural knowledge. Albert T. Corbett and John R. Anderson. **`UMUAI 1994`**. [[Paper](https://doi.org/10.1007/BF01099821)]
+* **`G-DINA`**, The Generalized DINA Model Framework. Jimmy de la Torre. **`Psychometrika 2011`**. [[Paper](https://doi.org/10.1007/s11336-011-9207-7)]
+* **`NeuralCD`**, Neural Cognitive Diagnosis for Intelligent Education Systems. Fei Wang et al. **`AAAI 2020`**. [[Paper](https://doi.org/10.1609/aaai.v34i04.6080)]
 
 #### Sequence modeling methods
 
-* **`DKT`**, Changes in knowledge states within response histories. **`NeurIPS 2015`**. [[Paper](https://proceedings.neurips.cc/paper_files/paper/2015/file/bac9162b47c56fc8a4d2a519803d51b3-Paper.pdf)]
-* **`DKVMN`**, Knowledge concepts and changes in their mastery. **`WWW 2017`**. [[Paper](https://doi.org/10.1145/3038912.3052580)]
-* **`SAKT`**, Historical interactions relevant to the target item. **`EDM 2019`**. [[Paper](https://files.eric.ed.gov/fulltext/ED599186.pdf)]
-* **`AKT`**, Item differences and decay of historical influence. **`KDD 2020`**. [[Paper](https://doi.org/10.1145/3394486.3403282)]
-* **`simpleKT`**, Item differences and relationships within response sequences. **`ICLR 2023`**. [[Paper](https://openreview.net/forum?id=9HiGqC9C-KA)]
-* **`DTransformer`**, stability of state diagnosis. **`WWW 2023`**. [[Paper](https://doi.org/10.1145/3543507.3583255)]
+* **`DKT`**, Deep Knowledge Tracing. Chris Piech et al. **`NeurIPS 2015`**. [[Paper](https://proceedings.neurips.cc/paper_files/paper/2015/file/bac9162b47c56fc8a4d2a519803d51b3-Paper.pdf)]
+* **`DKVMN`**, Dynamic Key-Value Memory Networks for Knowledge Tracing. Jiani Zhang et al. **`WWW 2017`**. [[Paper](https://doi.org/10.1145/3038912.3052580)]
+* **`SAKT`**, A Self-Attentive Model for Knowledge Tracing. Shalini Pandey and George Karypis. **`EDM 2019`**. [[Paper](https://files.eric.ed.gov/fulltext/ED599186.pdf)]
+* **`AKT`**, Context-Aware Attentive Knowledge Tracing. Aritra Ghosh et al. **`KDD 2020`**. [[Paper](https://doi.org/10.1145/3394486.3403282)]
+* **`simpleKT`**, simpleKT: A Simple But Tough-to-Beat Baseline for Knowledge Tracing. Zitao Liu et al. **`ICLR 2023`**. [[Paper](https://openreview.net/forum?id=9HiGqC9C-KA)]
+* **`DTransformer`**, Tracing Knowledge Instead of Patterns: Stable Knowledge Tracing with Diagnostic Transformer. Yu Yin et al. **`WWW 2023`**. [[Paper](https://doi.org/10.1145/3543507.3583255)]
 
 #### Learning fluctuations and uncertainty
 
-* **`FlucKT`**, Long-term learning trends and short-term fluctuations. **`AAAI 2025`**. [[Paper](https://doi.org/10.1609/aaai.v39i13.33562)]
-* **`UKT`**, Knowledge states and uncertainty in interactions. **`AAAI 2025`**. [[Paper](https://doi.org/10.1609/aaai.v39i27.35007)]
+* **`FlucKT`**, Cognitive Fluctuations Enhanced Attention Network for Knowledge Tracing. Mingliang Hou et al. **`AAAI 2025`**. [[Paper](https://doi.org/10.1609/aaai.v39i13.33562)]
+* **`UKT`**, Uncertainty-aware Knowledge Tracing. Weihua Cheng et al. **`AAAI 2025`**. [[Paper](https://doi.org/10.1609/aaai.v39i27.35007)]
 
 #### Knowledge relationship modeling
 
-* **`DIKT`**, State changes at the item and knowledge-concept levels. **`Expert Systems with Applications 2026`**. [[Paper](https://doi.org/10.1016/j.eswa.2025.129658)]
-* **`KT-DUSL`**, Propagation of mastery and uncertainty between knowledge concepts. **`EDM 2026`**. [[Paper](https://doi.org/10.5281/zenodo.21040060)]
+* **`DIKT`**, Interpretable knowledge tracing with dual-level knowledge states. Yanting Li et al. **`Expert Systems with Applications 2026`**. [[Paper](https://doi.org/10.1016/j.eswa.2025.129658)]
+* **`KT-DUSL`**, A New Domain-Informed Learner Model with Uncertainty-Aware Knowledge Mastery Propagation. Rania Ait Chabane et al. **`EDM 2026`**. [[Paper](https://doi.org/10.5281/zenodo.21040060)]
 
 #### Response behavior modeling
 
-* **`DACE`**, Knowledge states affected by guessing and copying. **`ACM TOIS 2025`**. [[Paper](https://doi.org/10.1145/3736576)]
-* **`DFIKT`**, Response records, time, attempts, and hint information. **`Knowledge-Based Systems 2026`**. [[Paper](https://doi.org/10.1016/j.knosys.2026.115715)]
+* **`DACE`**, Debiased Cognition Representation Learning for Knowledge Tracing. Xiangwei Lv et al. **`ACM TOIS 2025`**. [[Paper](https://doi.org/10.1145/3736576)]
+* **`DFIKT`**, Dual-domain knowledge fusion for interpretable knowledge tracing. Tao Zhou et al. **`Knowledge-Based Systems 2026`**. [[Paper](https://doi.org/10.1016/j.knosys.2026.115715)]
 
 #### Language-model-assisted prediction
 
-* **`OKT`**, Open-ended program responses and errors. **`EMNLP 2022`**. [[Paper](https://doi.org/10.18653/v1/2022.emnlp-main.254)]
-* **`CIKT`**, Learner profiles and subsequent response performance. **`EMNLP 2025`**. [[Paper](https://doi.org/10.18653/v1/2025.emnlp-main.975)]
-* **`IKT-EIA`**, Semantic explanations of knowledge states and subsequent responses. **`Knowledge-Based Systems 2026`**. [[Paper](https://doi.org/10.1016/j.knosys.2026.116071)]
-* **`StatusKT`**, Ability performance in mathematical problem-solving. **`Findings of ACL 2026`**. [[Paper](https://doi.org/10.18653/v1/2026.findings-acl.961)]
-* **`MicroC-KT`**, Individual histories and group response characteristics. **`ACL 2026`**. [[Paper](https://doi.org/10.18653/v1/2026.acl-long.1182)]
+* **`OKT`**, Open-ended Knowledge Tracing for Computer Science Education. Naiming Liu et al. **`EMNLP 2022`**. [[Paper](https://doi.org/10.18653/v1/2022.emnlp-main.254)]
+* **`CIKT`**, CIKT: A Collaborative and Iterative Knowledge Tracing Framework with Large Language Models. Runze Li et al. **`EMNLP 2025`**. [[Paper](https://doi.org/10.18653/v1/2025.emnlp-main.975)]
+* **`IKT-EIA`**, Interpretable knowledge tracing via explicit–implicit alignment. Ersheng Ni et al. **`Knowledge-Based Systems 2026`**. [[Paper](https://doi.org/10.1016/j.knosys.2026.116071)]
+* **`StatusKT`**, Tracing Mathematical Proficiency Through Problem-Solving Processes. Jungyang Park et al. **`Findings of ACL 2026`**. [[Paper](https://doi.org/10.18653/v1/2026.findings-acl.961)]
+* **`MicroC-KT`**, MicroC-KT: Modeling Community Effect via Learning Micro-Environment for Evidence-Grounded Explainable Knowledge Tracing. Zhiyi Duan et al. **`ACL 2026`**. [[Paper](https://doi.org/10.18653/v1/2026.acl-long.1182)]
 
 > *Note.* Methods are grouped by their primary modeling focus; categories are not mutually exclusive. Knowledge mastery is estimated by the models. Generated responses or explanations do not, by themselves, establish instructional effectiveness.
 
@@ -122,24 +122,24 @@ Entries follow the comparison tables of the paper. Years and descriptions are as
 
 #### Instructional interventions
 
-* **`Intervention-BKT`**, Knowledge mastery; response performance. **`ITS 2016`**. [[Paper](https://doi.org/10.1007/978-3-319-39583-8_20)]
-* **`CtrKT`**, Knowledge states; test performance. **`Computers and Education: Artificial Intelligence 2024`**. [[Paper](https://doi.org/10.1016/j.caeai.2024.100292)]
-* **Instructional POMDP**, Post-action instructional outcomes. **`Cognitive Science 2016`**. [[Paper](https://doi.org/10.1111/cogs.12290)]
+* **`Intervention-BKT`**, Intervention-BKT: Incorporating Instructional Interventions into Bayesian Knowledge Tracing. Chen Lin and Min Chi. **`ITS 2016`**. [[Paper](https://doi.org/10.1007/978-3-319-39583-8_20)]
+* **`CtrKT`**, Control knowledge tracing: Modeling students' learning dynamics from a control-theory perspective. Cheng Ning Loong and Chih-Chen Chang. **`Computers and Education: Artificial Intelligence 2024`**. [[Paper](https://doi.org/10.1016/j.caeai.2024.100292)]
+* **Instructional POMDP**, Faster Teaching via POMDP Planning. Anna N. Rafferty et al. **`Cognitive Science 2016`**. [[Paper](https://doi.org/10.1111/cogs.12290)]
 
 #### Time intervals and forgetting
 
-* **Half-Life Regression**, Delayed recall; memory retention. **`ACL 2016`**. [[Paper](https://doi.org/10.18653/v1/P16-1174)]
-* **`LPKT`**, Knowledge updates and subsequent responses. **`KDD 2021`**. [[Paper](https://doi.org/10.1145/3447548.3467237)]
-* **`LefoKT`**, adaptation to long histories; Subsequent responses. **`AAAI 2025`**. [[Paper](https://doi.org/10.1609/aaai.v39i27.34998)]
-* **`KVFKT`**, Responses; state updates. **`COLING 2025`**. [[Paper](https://aclanthology.org/2025.coling-main.297/)]
-* **Tawatsuji and Yamamoto**, Knowledge states; responses. **`Behaviormetrika 2026`**. [[Paper](https://doi.org/10.1007/s41237-026-00300-0)]
-* **Sha et al.**, Responses; forgetting. **`Knowledge-Based Systems 2026`**. [[Paper](https://doi.org/10.1016/j.knosys.2025.114884)]
+* **Half-Life Regression**, A Trainable Spaced Repetition Model for Language Learning. Burr Settles and Brendan Meeder. **`ACL 2016`**. [[Paper](https://doi.org/10.18653/v1/P16-1174)]
+* **`LPKT`**, Learning Process-consistent Knowledge Tracing. Shuanghong Shen et al. **`KDD 2021`**. [[Paper](https://doi.org/10.1145/3447548.3467237)]
+* **`LefoKT`**, Rethinking and Improving Student Learning and Forgetting Processes for Attention based Knowledge Tracing Models. Youheng Bai et al. **`AAAI 2025`**. [[Paper](https://doi.org/10.1609/aaai.v39i27.34998)]
+* **`KVFKT`**, KVFKT: A New Horizon in Knowledge Tracing with Attention-Based Embedding and Forgetting Curve Integration. Quanlong Guan et al. **`COLING 2025`**. [[Paper](https://aclanthology.org/2025.coling-main.297/)]
+* **Tawatsuji and Yamamoto**, Dynamic computational tracking of learners' knowledge states based on the cognitive diagnostic model. Yoshimasa Tawatsuji and Sho Yamamoto. **`Behaviormetrika 2026`**. [[Paper](https://doi.org/10.1007/s41237-026-00300-0)]
+* **Sha et al.**, Is there a better way to forget? Modelling memory decay in deep knowledge tracing. Alyssa Sha et al. **`Knowledge-Based Systems 2026`**. [[Paper](https://doi.org/10.1016/j.knosys.2025.114884)]
 
 #### Cross-period prediction and instructional effects
 
-* **Schuetze et al.**, Future learning performance. **`IJAIED 2025`**. [[Paper](https://doi.org/10.1007/s40593-025-00508-3)]
-* **Vanacore et al.**, On-demand tutoring in observational data; Intervention effects. **`EDM 2026`**. [[Paper](https://doi.org/10.5281/zenodo.21039738)]
-* **Ruan et al.**, Learning gains; individual differences. **`Machine Learning 2024`**. [[Paper](https://doi.org/10.1007/s10994-023-06423-9)]
+* **Schuetze et al.**, Capturing Session-to-Session Dynamics of Learning and Forgetting: Testing the Limits of Knowledge Tracing Models. Brendan A. Schuetze et al. **`IJAIED 2025`**. [[Paper](https://doi.org/10.1007/s40593-025-00508-3)]
+* **Vanacore et al.**, A Causal Framework for Estimating Heterogeneous Effects of On-Demand Tutoring. Kirk Vanacore et al. **`EDM 2026`**. [[Paper](https://doi.org/10.5281/zenodo.21039738)]
+* **Ruan et al.**, Reinforcement learning tutor better supported lower performers in a math task. Sherry Ruan et al. **`Machine Learning 2024`**. [[Paper](https://doi.org/10.1007/s10994-023-06423-9)]
 
 > *Note.* CtrKT uses psychological experiment/course data; Half-Life Regression uses language-learning records; KVFKT uses multiple KT datasets. POMDPs rely on assumptions about states and transitions. Long histories, continuous state estimation, temporal extrapolation, and open-loop prediction should be distinguished; time intervals are not equivalent to instructional interventions.
 
@@ -147,24 +147,24 @@ Entries follow the comparison tables of the paper. Years and descriptions are as
 
 #### Geometry understanding, solving, and tool execution
 
-* **`UniGeo`**, Calculation/proof correctness. **`EMNLP 2022`**. [[Paper](https://doi.org/10.18653/v1/2022.emnlp-main.218)]
-* **`Geoint-R1`**, Reasoning and construction outcomes. **`CVPR 2026`**. [[Paper](https://openaccess.thecvf.com/content/CVPR2026/html/Wei_Geoint-R1_Formalizing_Multimodal_Geometric_Reasoning_with_Dynamic_Auxiliary_Constructions_CVPR_2026_paper.html)]
-* **`GGBench`**, Geometry generation and reasoning. **`CVPR 2026`**. [[Paper](https://openaccess.thecvf.com/content/CVPR2026/html/Wei_GGBench_A_Geometric_Generative_Reasoning_Benchmark_for_Unified_Multimodal_Models_CVPR_2026_paper.html)]
-* **Mouselinos et al.**, Spatial relationships; construction solving. **`Findings of EMNLP 2024`**. [[Paper](https://doi.org/10.18653/v1/2024.findings-emnlp.360)]
-* **`GeoBuildBench`**, coverage; constraints. **`arXiv 2026`**. [[Paper](https://arxiv.org/abs/2605.13167)]
-* **Li et al.**, Teacher assessments: precision and pedagogical suitability. **`ICTMT 2026`**. [[Paper](https://ictmt17.org.uk/access-to-smp/)]
+* **`UniGeo`**, UniGeo: Unifying Geometry Logical Reasoning via Reformulating Mathematical Expression. Jiaqi Chen et al. **`EMNLP 2022`**. [[Paper](https://doi.org/10.18653/v1/2022.emnlp-main.218)]
+* **`Geoint-R1`**, Geoint-R1: Formalizing Multimodal Geometric Reasoning with Dynamic Auxiliary Constructions. Jingxuan Wei et al. **`CVPR 2026`**. [[Paper](https://openaccess.thecvf.com/content/CVPR2026/html/Wei_Geoint-R1_Formalizing_Multimodal_Geometric_Reasoning_with_Dynamic_Auxiliary_Constructions_CVPR_2026_paper.html)]
+* **`GGBench`**, GGBench: A Geometric Generative Reasoning Benchmark for Unified Multimodal Models. Jingxuan Wei et al. **`CVPR 2026`**. [[Paper](https://openaccess.thecvf.com/content/CVPR2026/html/Wei_GGBench_A_Geometric_Generative_Reasoning_Benchmark_for_Unified_Multimodal_Models_CVPR_2026_paper.html)]
+* **Mouselinos et al.**, Beyond Lines and Circles: Unveiling the Geometric Reasoning Gap in Large Language Models. Spyridon Mouselinos et al. **`Findings of EMNLP 2024`**. [[Paper](https://doi.org/10.18653/v1/2024.findings-emnlp.360)]
+* **`GeoBuildBench`**, GeoBuildBench: A Benchmark for Interactive and Executable Geometry Construction from Natural Language. Jinwoong Kim et al. **`arXiv 2026`**. [[Paper](https://arxiv.org/abs/2605.13167)]
+* **Li et al.**, Construct or Command? Pedagogical Decision Making in GeoGebra Created versus AI-Generated Dynamic Applets. Donglin Li et al. **`ICTMT 2026`**. [[Paper](https://ictmt17.org.uk/access-to-smp/)]
 
 #### Science, programming, and instructional interaction
 
-* **`ScienceWorld`**, rule execution and state updates; Task completion. **`EMNLP 2022`**. [[Paper](https://doi.org/10.18653/v1/2022.emnlp-main.775)]
-* **`DiscoveryWorld`**, process; knowledge discovery. **`NeurIPS 2024`**. [[Paper](https://doi.org/10.52202/079017-0324)]
-* **`InterCode`**, Interactive programming completion. **`NeurIPS 2023`**. [[Paper](https://doi.org/10.52202/075280-1035)]
-* **`TutorGym`**, Agent behavior; instructional steps. **`AIED 2025`**. [[Paper](https://doi.org/10.1007/978-3-031-98420-4_26)]
+* **`ScienceWorld`**, ScienceWorld: Is your Agent Smarter than a 5th Grader?. Ruoyao Wang et al. **`EMNLP 2022`**. [[Paper](https://doi.org/10.18653/v1/2022.emnlp-main.775)]
+* **`DiscoveryWorld`**, DiscoveryWorld: A Virtual Environment for Developing and Evaluating Automated Scientific Discovery Agents. Peter Jansen et al. **`NeurIPS 2024`**. [[Paper](https://doi.org/10.52202/079017-0324)]
+* **`InterCode`**, InterCode: Standardizing and Benchmarking Interactive Coding with Execution Feedback. John Yang et al. **`NeurIPS 2023`**. [[Paper](https://doi.org/10.52202/075280-1035)]
+* **`TutorGym`**, TutorGym: A Testbed for Evaluating AI Agents as Tutors and Students. Daniel Weitekamp et al. **`AIED 2025`**. [[Paper](https://doi.org/10.1007/978-3-031-98420-4_26)]
 
 #### Learning processes and diagnosis
 
-* **`ProgFeed`**, Completion performance; feedback effects. **`Proceedings of the Impactful and Responsible AI Systems for Education Workshop 2026`**. [[Paper](https://proceedings.mlr.press/v339/heickal26a.html)]
-* **Yasir et al.**, Diagnostic accuracy; feedback quality. **`BEA Workshop 2026`**. [[Paper](https://doi.org/10.18653/v1/2026.bea-1.56)]
+* **`ProgFeed`**, A Classroom Study of LLM-generated Feedback Intervention in Introductory Programming. Hasnain Heickal and Andrew Lan. **`Proceedings of the Impactful and Responsible AI Systems for Education Workshop 2026`**. [[Paper](https://proceedings.mlr.press/v339/heickal26a.html)]
+* **Yasir et al.**, Confirming Correct, Missing the Rest: LLM Tutoring Agents Struggle Where Feedback Matters Most. Tahreem Yasir et al. **`BEA Workshop 2026`**. [[Paper](https://doi.org/10.18653/v1/2026.bea-1.56)]
 
 ## Instructional Process Simulation
 
@@ -172,67 +172,67 @@ Entries follow the comparison tables of the paper. Years and descriptions are as
 
 #### Cognitive rules and skill learning
 
-* **`SimStudent`**, Solution accuracy; tutor authoring. **`IJAIED 2015`**. [[Paper](https://doi.org/10.1007/s40593-014-0020-1)]
-* **AL simulated learner**, Real versus simulated learning outcomes. **`IJAIED 2025`**. [[Paper](https://doi.org/10.1007/s40593-025-00511-8)]
+* **`SimStudent`**, Teaching the Teacher: Tutoring SimStudent Leads to More Effective Cognitive Tutor Authoring. Noboru Matsuda et al. **`IJAIED 2015`**. [[Paper](https://doi.org/10.1007/s40593-014-0020-1)]
+* **AL simulated learner**, Evidence and Theory for why the Best Example-Problem Ratio To Optimize Learning Gain Depends on Knowledge Content. Napol Rachatasumrit et al. **`IJAIED 2025`**. [[Paper](https://doi.org/10.1007/s40593-025-00511-8)]
 
 #### Profiles and learning histories
 
-* **Liu et al.**, scaffolding strategies of teachers. **`EMNLP 2024`**. [[Paper](https://doi.org/10.18653/v1/2024.emnlp-main.37)]
-* **`TeachTune`**, Teacher assessments; profile consistency. **`CHI 2025`**. [[Paper](https://doi.org/10.1145/3706598.3714054)]
-* **Classroom Simulacra**, correctness and inter-student correlation. **`CHI 2025`**. [[Paper](https://doi.org/10.1145/3706598.3713773)]
-* **Who Am I?**, comparison with real responses. **`EMNLP 2026`**. [[Paper](https://doi.org/10.18653/2026.emnlp-main.415)]
+* **Liu et al.**, Personality-aware Student Simulation for Conversational Intelligent Tutoring Systems. Zhengyuan Liu et al. **`EMNLP 2024`**. [[Paper](https://doi.org/10.18653/v1/2024.emnlp-main.37)]
+* **`TeachTune`**, TeachTune: Reviewing Pedagogical Agents Against Diverse Student Profiles with Simulated Students. Hyoungwook Jin et al. **`CHI 2025`**. [[Paper](https://doi.org/10.1145/3706598.3714054)]
+* **Classroom Simulacra**, Classroom Simulacra: Building Contextual Student Generative Agents in Online Education for Learning Behavioral Simulation. Songlin Xu et al. **`CHI 2025`**. [[Paper](https://doi.org/10.1145/3706598.3713773)]
+* **Who Am I?**, Who Am I? History-Aware Profiles for Student Simulation in Tutoring Dialogues. Zhangqi Duan et al. **`EMNLP 2026`**. [[Paper](https://doi.org/10.18653/2026.emnlp-main.415)]
 
 #### Cognitive differences and responsiveness to guidance
 
-* **Wu et al.**, Cognitive and behavioral comparison of programs. **`ACL 2025`**. [[Paper](https://doi.org/10.18653/v1/2025.acl-long.488)]
-* **Que et al.**, Same-item diagnosis; bias by ability level. **`Findings of ACL 2026`**. [[Paper](https://doi.org/10.18653/v1/2026.findings-acl.302)]
-* **`CPT-Agent`**, Automatic and human evaluation; revisions. **`ACL 2026`**. [[Paper](https://doi.org/10.18653/v1/2026.acl-long.846)]
-* **`StudentSim`**, Individual records; post-guidance responses. **`arXiv 2026`**. [[Paper](https://arxiv.org/abs/2609.01591)]
-* **`HACHIMI-II`**, ability distributions and error reproduction. **`arXiv 2026 preprint`**. [[Paper](https://arxiv.org/abs/2610.19654)]
+* **Wu et al.**, Embracing Imperfection: Simulating Students with Diverse Cognitive Levels Using LLM-based Agents. Tao Wu et al. **`ACL 2025`**. [[Paper](https://doi.org/10.18653/v1/2025.acl-long.488)]
+* **Que et al.**, One LLM Does Not Simulate All Students: Ability-Aware Student Simulation via Cognitive Diagnosis Guided LLM Assignment. Huixing Que et al. **`Findings of ACL 2026`**. [[Paper](https://doi.org/10.18653/v1/2026.findings-acl.302)]
+* **`CPT-Agent`**, CPT-Agent: A Cognitive Process Theory-driven Framework for Student Simulation in Writing Development. Yuhan Chen et al. **`ACL 2026`**. [[Paper](https://doi.org/10.18653/v1/2026.acl-long.846)]
+* **`StudentSim`**, StudentSim: Training LLM-based Student Simulators. Ke Yang et al. **`arXiv 2026`**. [[Paper](https://arxiv.org/abs/2609.01591)]
+* **`HACHIMI-II`**, HACHIMI-II: From Role-Play to Learner Behavior Modeling for Faithful Student Simulation. Yilin Jiang et al. **`arXiv 2026 preprint`**. [[Paper](https://arxiv.org/abs/2610.19654)]
 
 #### Simulation quality evaluation
 
-* **Nguyen and Cao**, Grade appropriateness; knowledge scope. **`Journal of Science Education and Technology 2026`**. [[Paper](https://doi.org/10.1007/s10956-026-10333-5)]
-* **Scarlatos et al.**, linguistic, behavioral, and cognitive dimensions. **`ACL 2026`**. [[Paper](https://doi.org/10.18653/v1/2026.acl-long.1960)]
+* **Nguyen and Cao**, Exploring the Capacity of Large Language Models to Simulate Students' Scientific Thinking: Insights for Responsive Teaching. Ha Nguyen and Jie Cao. **`Journal of Science Education and Technology 2026`**. [[Paper](https://doi.org/10.1007/s10956-026-10333-5)]
+* **Scarlatos et al.**, Simulated Students in Tutoring Dialogues: Substance or Illusion?. Alexander Scarlatos et al. **`ACL 2026`**. [[Paper](https://doi.org/10.18653/v1/2026.acl-long.1960)]
 
 ### Instructional Interaction and Classroom Simulation
 
 #### Instructional interaction and collaborative learning
 
-* **`SimClass`**, User experiments in two courses; interaction analysis. **`NAACL 2025`**. [[Paper](https://doi.org/10.18653/v1/2025.naacl-long.520)]
-* **`MAIC`**, Course pilots; learning behavior. **`Journal of Computer Science and Technology 2026`**. [[Paper](https://doi.org/10.1007/s11390-025-6000-0)]
-* **`SAGE`**, Simulation evaluation; real-student study. **`AAAI 2026`**. [[Paper](https://doi.org/10.1609/aaai.v40i48.42120)]
-* **Be My Mate**, System demonstration; preliminary functions. **`INLG (Demo) 2024`**. [[Paper](https://doi.org/10.18653/v1/2024.inlg-demos.1)]
-* **`PEERS`**, appropriateness of dialogue (preliminary). **`ACL (SRW) 2025`**. [[Paper](https://doi.org/10.18653/v1/2025.acl-srw.66)]
-* **`AgentSchool`**, Simulated cognitive trajectories and group interaction. **`arXiv 2026`**. [[Paper](https://arxiv.org/abs/2605.30144)]
-* **Hao et al.**, Behavior and performance in actual courses. **`Computers & Education 2026`**. [[Paper](https://doi.org/10.1016/j.compedu.2025.105472)]
+* **`SimClass`**, Simulating Classroom Education with LLM-Empowered Agents. Zheyuan Zhang et al. **`NAACL 2025`**. [[Paper](https://doi.org/10.18653/v1/2025.naacl-long.520)]
+* **`MAIC`**, From MOOC to MAIC: Reimagine Online Teaching and Learning Through LLM-Driven Agents. Ji-Fan Yu et al. **`Journal of Computer Science and Technology 2026`**. [[Paper](https://doi.org/10.1007/s11390-025-6000-0)]
+* **`SAGE`**, SAGE: A Compositional Multi-Agent LLM Framework with Pedagogical Reasoning for Structured Collaborative Problem Solving. Van-Khanh Tran et al. **`AAAI 2026`**. [[Paper](https://doi.org/10.1609/aaai.v40i48.42120)]
+* **Be My Mate**, Be My Mate: Simulating Virtual Students for collaboration using Large Language Models. Sergi Solera-Monforte et al. **`INLG (Demo) 2024`**. [[Paper](https://doi.org/10.18653/v1/2024.inlg-demos.1)]
+* **`PEERS`**, Foundations of PEERS: Assessing LLM Role Performance in Educational Simulations. Jasper Meynard Arana et al. **`ACL (SRW) 2025`**. [[Paper](https://doi.org/10.18653/v1/2025.acl-srw.66)]
+* **`AgentSchool`**, AgentSchool: An LLM-Powered Multi-Agent Simulation for Education. Yulei Ye et al. **`arXiv 2026`**. [[Paper](https://arxiv.org/abs/2605.30144)]
+* **Hao et al.**, Mapping student-AI interaction dynamics in multi-agent learning environments: Supporting personalized learning and reducing performance gaps. Zhanxin Hao et al. **`Computers & Education 2026`**. [[Paper](https://doi.org/10.1016/j.compedu.2025.105472)]
 
 #### Teacher training and instructional evaluation
 
-* **`SENEM-AI`**, Preliminary usability and experience. **`SoftwareX 2025`**. [[Paper](https://doi.org/10.1016/j.softx.2025.102278)]
-* **`AI-ClassSims`**, no controlled effectiveness trial. **`IETC 2026`**. [[Paper](https://doi.org/10.1109/ietc69527.2026.11568604)]
-* **`MAMS`**, 64 preservice teachers; behavioral analysis. **`Journal of Educational Computing Research 2026`**. [[Paper](https://doi.org/10.1177/07356331261494349)]
-* **Dai et al.**, 22 preservice teachers; mixed methods. **`Learning and Instruction 2026`**. [[Paper](https://doi.org/10.1016/j.learninstruc.2026.102381)]
-* **`EducationQ`**, expert and automatic assessment. **`ACL 2025`**. [[Paper](https://doi.org/10.18653/v1/2025.acl-long.1576)]
+* **`SENEM-AI`**, SENEM-AI: Leveraging LLMs for student behavior simulation in virtual learning environments. Viviana Pentangelo et al. **`SoftwareX 2025`**. [[Paper](https://doi.org/10.1016/j.softx.2025.102278)]
+* **`AI-ClassSims`**, AI-ClassSims: Multi-Agent LLM Classroom Simulation with Real-Time Feedback for Teacher Training. Majid Memari and Krista Ruggles. **`IETC 2026`**. [[Paper](https://doi.org/10.1109/ietc69527.2026.11568604)]
+* **`MAMS`**, From Prompting to Scaffolding: Divergent Human–AI Interaction Pathways of Pre-Service Teachers in Multi-Agent Micro-Teaching Simulation (MAMS). Ruiqing Du et al. **`Journal of Educational Computing Research 2026`**. [[Paper](https://doi.org/10.1177/07356331261494349)]
+* **Dai et al.**, Investigating preservice teachers' emotions and dialogic teaching practices in simulation-based learning with artificial intelligence-powered virtual student agents. Chih-Pu Dai et al. **`Learning and Instruction 2026`**. [[Paper](https://doi.org/10.1016/j.learninstruc.2026.102381)]
+* **`EducationQ`**, EducationQ: Evaluating LLMs' Teaching Capabilities Through Multi-Agent Dialogue Framework. Yao Shi et al. **`ACL 2025`**. [[Paper](https://doi.org/10.18653/v1/2025.acl-long.1576)]
 
 ### Using Simulators for Training and Evaluation
 
 #### Instructional model training and agent testing
 
-* **Dinucu-Jianu et al.**, Pedagogical quality; student problem solving. **`EMNLP 2025`**. [[Paper](https://doi.org/10.18653/v1/2025.emnlp-main.15)]
-* **`StudentSim`**, responsiveness to guidance; chess expert assessment. **`arXiv 2026`**. [[Paper](https://arxiv.org/abs/2609.01591)]
-* **Kadam et al.**, stability; cost. **`Simulation Modelling Practice and Theory 2026`**. [[Paper](https://doi.org/10.1016/j.simpat.2026.103316)]
-* **`TutorGym`**, hint quality; learning curves. **`AIED 2025`**. [[Paper](https://doi.org/10.1007/978-3-031-98420-4_26)]
-* **TRAVER / DICT**, Task completion; guidance success rate. **`Findings of ACL 2025`**. [[Paper](https://doi.org/10.18653/v1/2025.findings-acl.642)]
+* **Dinucu-Jianu et al.**, From Problem-Solving to Teaching Problem-Solving: Aligning LLMs with Pedagogy using Reinforcement Learning. David Dinucu-Jianu et al. **`EMNLP 2025`**. [[Paper](https://doi.org/10.18653/v1/2025.emnlp-main.15)]
+* **`StudentSim`**, StudentSim: Training LLM-based Student Simulators. Ke Yang et al. **`arXiv 2026`**. [[Paper](https://arxiv.org/abs/2609.01591)]
+* **Kadam et al.**, A simulation framework for benchmarking reinforcement learning policies in adaptive mock-interview tutoring. Shilpa Kadam et al. **`Simulation Modelling Practice and Theory 2026`**. [[Paper](https://doi.org/10.1016/j.simpat.2026.103316)]
+* **`TutorGym`**, TutorGym: A Testbed for Evaluating AI Agents as Tutors and Students. Daniel Weitekamp et al. **`AIED 2025`**. [[Paper](https://doi.org/10.1007/978-3-031-98420-4_26)]
+* **TRAVER / DICT**, Training Turn-by-Turn Verifiers for Dialogue Tutoring Agents: The Curious Case of LLMs as Your Coding Tutors. Jian Wang et al. **`Findings of ACL 2025`**. [[Paper](https://doi.org/10.18653/v1/2025.findings-acl.642)]
 
 #### Instructional evaluation and simulation quality
 
-* **`MathTutorBench`**, response; multi-turn performance. **`EMNLP 2025`**. [[Paper](https://doi.org/10.18653/v1/2025.emnlp-main.11)]
-* **`EducationQ`**, feedback; strategy quality. **`ACL 2025`**. [[Paper](https://doi.org/10.18653/v1/2025.acl-long.1576)]
-* **Scarlatos et al.**, Linguistic, behavioral, and cognitive consistency. **`ACL 2026`**. [[Paper](https://doi.org/10.18653/v1/2026.acl-long.1960)]
-* **`StudentSimEval`**, responsiveness to guidance. **`arXiv 2026`**. [[Paper](https://arxiv.org/abs/2609.01591)]
-* **Ion and Collins-Thompson**, Linguistic, cognitive, and joint distributions. **`L@S 2026`**. [[Paper](https://doi.org/10.1145/3774398.3811608)]
-* **Li et al.**, epistemic network analysis. **`ICCE 2025`**. [[Paper](https://doi.org/10.58459/icce.2025.6066)]
+* **`MathTutorBench`**, MathTutorBench: A Benchmark for Measuring Open-ended Pedagogical Capabilities of LLM Tutors. Jakub Macina et al. **`EMNLP 2025`**. [[Paper](https://doi.org/10.18653/v1/2025.emnlp-main.11)]
+* **`EducationQ`**, EducationQ: Evaluating LLMs' Teaching Capabilities Through Multi-Agent Dialogue Framework. Yao Shi et al. **`ACL 2025`**. [[Paper](https://doi.org/10.18653/v1/2025.acl-long.1576)]
+* **Scarlatos et al.**, Simulated Students in Tutoring Dialogues: Substance or Illusion?. Alexander Scarlatos et al. **`ACL 2026`**. [[Paper](https://doi.org/10.18653/v1/2026.acl-long.1960)]
+* **`StudentSimEval`**, StudentSim: Training LLM-based Student Simulators. Ke Yang et al. **`arXiv 2026`**. [[Paper](https://arxiv.org/abs/2609.01591)]
+* **Ion and Collins-Thompson**, Measuring Simulation Fidelity via Statistical Detectability: A Diagnostic Framework for AI-Generated Tutoring Conversations. Michael Ion and Kevyn Collins-Thompson. **`L@S 2026`**. [[Paper](https://doi.org/10.1145/3774398.3811608)]
+* **Li et al.**, How Real Is AI Tutoring? Comparing Simulated and Human Dialogues in One-on-One Instruction. Ruijia Li et al. **`ICCE 2025`**. [[Paper](https://doi.org/10.58459/icce.2025.6066)]
 
 > *Note.* Environments in the upper group are used to train or test instructional agents; those in the lower group evaluate instructional quality or the simulators themselves. StudentSim and StudentSimEval come from the same study and correspond to its training use and its evaluation protocol, respectively. MathTutorBench and EducationQ evaluate tutors rather than student simulators.
 
@@ -242,67 +242,67 @@ Entries follow the comparison tables of the paper. Years and descriptions are as
 
 #### Learning dynamics and instructional arrangements
 
-* **Rafferty et al.**, instructional efficiency. **`Cognitive Science 2016`**. [[Paper](https://doi.org/10.1111/cogs.12290)]
-* **`Intervention-BKT`**, Post-intervention performance; not a complete planner. **`ITS 2016`**. [[Paper](https://doi.org/10.1007/978-3-319-39583-8_20)]
-* **`CtrKT`**, Resources and instructional arrangements. **`Computers and Education: Artificial Intelligence 2024`**. [[Paper](https://doi.org/10.1016/j.caeai.2024.100292)]
-* **Half-Life Regression**, Review arrangements; not optimal scheduling. **`ACL 2016`**. [[Paper](https://doi.org/10.18653/v1/P16-1174)]
+* **Rafferty et al.**, Faster Teaching via POMDP Planning. Anna N. Rafferty et al. **`Cognitive Science 2016`**. [[Paper](https://doi.org/10.1111/cogs.12290)]
+* **`Intervention-BKT`**, Intervention-BKT: Incorporating Instructional Interventions into Bayesian Knowledge Tracing. Chen Lin and Min Chi. **`ITS 2016`**. [[Paper](https://doi.org/10.1007/978-3-319-39583-8_20)]
+* **`CtrKT`**, Control knowledge tracing: Modeling students' learning dynamics from a control-theory perspective. Cheng Ning Loong and Chih-Chen Chang. **`Computers and Education: Artificial Intelligence 2024`**. [[Paper](https://doi.org/10.1016/j.caeai.2024.100292)]
+* **Half-Life Regression**, A Trainable Spaced Repetition Model for Language Learning. Burr Settles and Brendan Meeder. **`ACL 2016`**. [[Paper](https://doi.org/10.18653/v1/P16-1174)]
 
 #### Knowledge structure, pathways, and content generation
 
-* **Vu et al.**, Prerequisites; topic sequencing. **`BEA Workshop 2025`**. [[Paper](https://doi.org/10.18653/v1/2025.bea-1.53)]
-* **`EduPlanner`**, Personalized instructional content. **`IEEE TLT 2025`**. [[Paper](https://doi.org/10.1109/tlt.2025.3561332)]
-* **`Pxplore`**, policy optimization; Learning path selection. **`WWW 2026`**. [[Paper](https://doi.org/10.1145/3774904.3792245)]
-* **`LearnerCoMPASS`**, Personalized knowledge paths. **`ACL 2026`**. [[Paper](https://doi.org/10.18653/v1/2026.acl-long.408)]
-* **Goslen et al.**, Predicting subsequent task plans. **`IJAIED 2025`**. [[Paper](https://doi.org/10.1007/s40593-024-00421-1)]
-* **`PathBuilder`**, Content arrangements driven by diagnosis. **`ACL (Demo) 2026`**. [[Paper](https://doi.org/10.18653/v1/2026.acl-demo.50)]
-* **`PersonaPath`**, Path validity and individual adaptation. **`IJCNLP-AACL 2026`**. [[Paper](https://doi.org/10.18653/2026.aacl-long.154)]
+* **Vu et al.**, A Bayesian Approach to Inferring Prerequisite Structures and Topic Difficulty in Language Learning. Anh-Duc Vu et al. **`BEA Workshop 2025`**. [[Paper](https://doi.org/10.18653/v1/2025.bea-1.53)]
+* **`EduPlanner`**, EduPlanner: LLM-Based Multiagent Systems for Customized and Intelligent Instructional Design. Xueqiao Zhang et al. **`IEEE TLT 2025`**. [[Paper](https://doi.org/10.1109/tlt.2025.3561332)]
+* **`Pxplore`**, Personalized Learning Path Planning through Goal-Driven Learner State Modeling. Joy Jia Yin Lim et al. **`WWW 2026`**. [[Paper](https://doi.org/10.1145/3774904.3792245)]
+* **`LearnerCoMPASS`**, LearnerCoMPASS: Intelligent Tutoring System with Dynamic Cognitive Diagnosis and Multi-Model Path Planning. Ziji Sheng et al. **`ACL 2026`**. [[Paper](https://doi.org/10.18653/v1/2026.acl-long.408)]
+* **Goslen et al.**, LLM-Based Student Plan Generation for Adaptive Scaffolding in Game-Based Learning Environments. Alex Goslen et al. **`IJAIED 2025`**. [[Paper](https://doi.org/10.1007/s40593-024-00421-1)]
+* **`PathBuilder`**, PathBuilder: A Quality-Controlled LLM System for Personalized Learning Pathways. Jasper Meynard Arana et al. **`ACL (Demo) 2026`**. [[Paper](https://doi.org/10.18653/v1/2026.acl-demo.50)]
+* **`PersonaPath`**, PersonaPath: Towards Knowledge-Centric Personalized Learning Path Planning. Yu Liu et al. **`IJCNLP-AACL 2026`**. [[Paper](https://doi.org/10.18653/2026.aacl-long.154)]
 
 ### World Models and Instructional Policy Learning
 
 #### Historical data and real instruction
 
-* **Zhou et al.**, Real classroom learning performance. **`IJAIED 2022`**. [[Paper](https://doi.org/10.1007/s40593-021-00269-9)]
-* **Ruan et al.**, Post-test minus pre-test; NLG. **`Machine Learning 2024`**. [[Paper](https://doi.org/10.1007/s10994-023-06423-9)]
-* **Alam et al.**, LE; tutor time. **`EDM 2024`**. [[Paper](https://doi.org/10.5281/zenodo.12729806)]
-* **`DCQN`**, offline policy evaluation. **`Knowledge-Based Systems 2024`**. [[Paper](https://doi.org/10.1016/j.knosys.2023.111242)]
-* **Gao et al.**, policy value estimation errors. **`AAAI 2024`**. [[Paper](https://doi.org/10.1609/aaai.v38i11.29102)]
+* **Zhou et al.**, Leveraging Granularity: Hierarchical Reinforcement Learning for Pedagogical Policy Induction. Guojing Zhou et al. **`IJAIED 2022`**. [[Paper](https://doi.org/10.1007/s40593-021-00269-9)]
+* **Ruan et al.**, Reinforcement learning tutor better supported lower performers in a math task. Sherry Ruan et al. **`Machine Learning 2024`**. [[Paper](https://doi.org/10.1007/s10994-023-06423-9)]
+* **Alam et al.**, How Much Training is Needed? Reducing Training Time using Deep Reinforcement Learning in an Intelligent Tutor. Nazia Alam et al. **`EDM 2024`**. [[Paper](https://doi.org/10.5281/zenodo.12729806)]
+* **`DCQN`**, Doubly constrained offline reinforcement learning for learning path recommendation. Yue Yun et al. **`Knowledge-Based Systems 2024`**. [[Paper](https://doi.org/10.1016/j.knosys.2023.111242)]
+* **Gao et al.**, Get a Head Start: On-Demand Pedagogical Policy Selection in Intelligent Tutoring. Ge Gao et al. **`AAAI 2024`**. [[Paper](https://doi.org/10.1609/aaai.v38i11.29102)]
 
 #### Simulation training and policy evaluation
 
-* **Kadam et al.**, time to mastery; cost. **`Simulation Modelling Practice and Theory 2026`**. [[Paper](https://doi.org/10.1016/j.simpat.2026.103316)]
-* **`StudentSim`**, Accurate and personalized guidance; Expert human assessment. **`arXiv 2026`**. [[Paper](https://arxiv.org/abs/2609.01591)]
-* **Che et al.**, Mean/median reward; feature ablation. **`Scientific Reports 2026`**. [[Paper](https://doi.org/10.1038/s41598-025-29892-5)]
+* **Kadam et al.**, A simulation framework for benchmarking reinforcement learning policies in adaptive mock-interview tutoring. Shilpa Kadam et al. **`Simulation Modelling Practice and Theory 2026`**. [[Paper](https://doi.org/10.1016/j.simpat.2026.103316)]
+* **`StudentSim`**, StudentSim: Training LLM-based Student Simulators. Ke Yang et al. **`arXiv 2026`**. [[Paper](https://arxiv.org/abs/2609.01591)]
+* **Che et al.**, The necessity of multimodal feedback for learning effective pedagogical policies with reinforcement learning. Lingxuan Che et al. **`Scientific Reports 2026`**. [[Paper](https://doi.org/10.1038/s41598-025-29892-5)]
 
 #### Tutoring dialogue and reward design
 
-* **Dinucu-Jianu et al.**, Δsolve rate; leaked solutions. **`EMNLP 2025`**. [[Paper](https://doi.org/10.18653/v1/2025.emnlp-main.15)]
-* **`PEARL`**, teacher preference; rounds. **`arXiv 2026`**. [[Paper](https://arxiv.org/abs/2605.29582)]
-* **`Eduardo`**, pedagogical/factual metrics. **`arXiv 2026`**. [[Paper](https://arxiv.org/abs/2610.06446)]
+* **Dinucu-Jianu et al.**, From Problem-Solving to Teaching Problem-Solving: Aligning LLMs with Pedagogy using Reinforcement Learning. David Dinucu-Jianu et al. **`EMNLP 2025`**. [[Paper](https://doi.org/10.18653/v1/2025.emnlp-main.15)]
+* **`PEARL`**, PEARL: Training Socratic Tutors with Pedagogically Aligned Reinforcement Learning. Qikai Chang et al. **`arXiv 2026`**. [[Paper](https://arxiv.org/abs/2605.29582)]
+* **`Eduardo`**, The Assistance Dilemma: Learning to Teach via Multi-Turn Reinforcement Learning. Jakub Macina et al. **`arXiv 2026`**. [[Paper](https://arxiv.org/abs/2610.06446)]
 
 ### Continuous Instruction and Feedback-Driven Decisions
 
 #### Feedback and policy methods
 
-* **BKT; instructional POMDP**, Feedback updates beliefs and subsequent actions. **`UMUAI; Cognitive Science 1994; 2016`**. [[Paper](https://doi.org/10.1007/BF01099821)] [[Paper](https://doi.org/10.1111/cogs.12290)]
-* **Gao et al.**, Subgroup selection outperformed uniform selection (as reported). **`AAAI 2024`**. [[Paper](https://doi.org/10.1609/aaai.v38i11.29102)]
-* **Che et al.**, without cognitive features 5.213; repeated rules 6.564. **`Scientific Reports 2026`**. [[Paper](https://doi.org/10.1038/s41598-025-29892-5)]
+* **BKT; instructional POMDP**, Knowledge tracing: Modeling the acquisition of procedural knowledge. Albert T. Corbett and John R. Anderson; Faster Teaching via POMDP Planning. Anna N. Rafferty et al. **`UMUAI; Cognitive Science 1994; 2016`**. [[Paper](https://doi.org/10.1007/BF01099821)] [[Paper](https://doi.org/10.1111/cogs.12290)]
+* **Gao et al.**, Get a Head Start: On-Demand Pedagogical Policy Selection in Intelligent Tutoring. Ge Gao et al. **`AAAI 2024`**. [[Paper](https://doi.org/10.1609/aaai.v38i11.29102)]
+* **Che et al.**, The necessity of multimodal feedback for learning effective pedagogical policies with reinforcement learning. Lingxuan Che et al. **`Scientific Reports 2026`**. [[Paper](https://doi.org/10.1038/s41598-025-29892-5)]
 
 #### Real instructional experiments
 
-* **Matayoshi et al.**, difference diminished over time. **`JEDM 2025`**. [[Paper](https://doi.org/10.5281/zenodo.15698758)]
-* **Tithi et al.**, DRL 72.5; control 65.7. **`arXiv 2026`**. [[Paper](https://arxiv.org/abs/2602.07308)]
-* **Suen and Hung**, Cohen's d=0.39–0.90; no randomized control. **`IEEE TLT 2026`**. [[Paper](https://doi.org/10.1109/tlt.2026.3693864)]
-* **Vanzo et al.**, Higher satisfaction and intention to continue; gains varied by class. **`ACL 2025`**. [[Paper](https://doi.org/10.18653/v1/2025.acl-long.1502)]
-* **Sibley et al.**, No significant group differences in learning, load, or experience. **`Computers and Education Open 2026`**. [[Paper](https://doi.org/10.1016/j.caeo.2026.100420)]
-* **Tutor CoPilot**, SE=1.5 percentage points. **`arXiv 2026 revised preprint`**. [[Paper](https://arxiv.org/abs/2410.03017v3)]
-* **Kestin et al.**, valid observations 142 vs. 174. **`Scientific Reports 2025`**. [[Paper](https://doi.org/10.1038/s41598-025-97652-6)]
-* **Bastani et al.**, GPT Tutor not significantly different. **`PNAS 2025`**. [[Paper](https://doi.org/10.1073/pnas.2422633122)]
+* **Matayoshi et al.**, Using a Randomized Experiment to Compare Mastery Learning Thresholds. Jeffrey Matayoshi et al. **`JEDM 2025`**. [[Paper](https://doi.org/10.5281/zenodo.15698758)]
+* **Tithi et al.**, Adaptive Scaffolding for Cognitive Engagement in an Intelligent Tutoring System. Sutapa Dey Tithi et al. **`arXiv 2026`**. [[Paper](https://arxiv.org/abs/2602.07308)]
+* **Suen and Hung**, An Interpretable Closed-Loop Intelligent Tutoring System for Multimodal Affective Feedback in Asynchronous Presentation Training. Hung-Yue Suen and Kuo-En Hung. **`IEEE TLT 2026`**. [[Paper](https://doi.org/10.1109/tlt.2026.3693864)]
+* **Vanzo et al.**, GPT-4 as a Homework Tutor Can Improve Student Engagement and Learning Outcomes. Alessandro Vanzo et al. **`ACL 2025`**. [[Paper](https://doi.org/10.18653/v1/2025.acl-long.1502)]
+* **Sibley et al.**, Effectiveness of adaptive versus non-adaptive intelligent tutoring systems in early primary mathematics. Leonie Sibley et al. **`Computers and Education Open 2026`**. [[Paper](https://doi.org/10.1016/j.caeo.2026.100420)]
+* **Tutor CoPilot**, Tutor CoPilot: A Human-AI Approach for Scaling Real-Time Expertise. Rose E. Wang et al. **`arXiv 2026 revised preprint`**. [[Paper](https://arxiv.org/abs/2410.03017v3)]
+* **Kestin et al.**, AI tutoring outperforms in-class active learning: an RCT introducing a novel research-based design in an authentic educational setting. Greg Kestin et al. **`Scientific Reports 2025`**. [[Paper](https://doi.org/10.1038/s41598-025-97652-6)]
+* **Bastani et al.**, Generative AI without guardrails can harm learning: Evidence from high school mathematics. Hamsa Bastani et al. **`PNAS 2025`**. [[Paper](https://doi.org/10.1073/pnas.2422633122)]
 
 #### Participatory design, longitudinal and causal research
 
-* **Ko and Hughes**, not an effectiveness trial. **`Computers and Education: Artificial Intelligence 2026`**. [[Paper](https://doi.org/10.1016/j.caeai.2026.100560)]
-* **Schuetze et al.**, Temporal extrapolation failed to reproduce spacing effects. **`IJAIED 2025`**. [[Paper](https://doi.org/10.1007/s40593-025-00508-3)]
-* **Vanacore et al.**, next skill about +3 percentage points. **`EDM 2026`**. [[Paper](https://doi.org/10.5281/zenodo.21039738)]
+* **Ko and Hughes**, Value-sensitive design in action: Designing student-centered intelligent tutoring systems with community college students and instructors. Eunhye Grace Ko and Joan E. Hughes. **`Computers and Education: Artificial Intelligence 2026`**. [[Paper](https://doi.org/10.1016/j.caeai.2026.100560)]
+* **Schuetze et al.**, Capturing Session-to-Session Dynamics of Learning and Forgetting: Testing the Limits of Knowledge Tracing Models. Brendan A. Schuetze et al. **`IJAIED 2025`**. [[Paper](https://doi.org/10.1007/s40593-025-00508-3)]
+* **Vanacore et al.**, A Causal Framework for Estimating Heterogeneous Effects of On-Demand Tutoring. Kirk Vanacore et al. **`EDM 2026`**. [[Paper](https://doi.org/10.5281/zenodo.21039738)]
 
 > *Note.* The additional experiments have different controls and their effect magnitudes should not be compared across studies. Tutor CoPilot's sample and session counts follow the v3 full text; SE denotes standard error. Kestin et al. report post-test medians, and observation counts are not numbers of distinct students. Bastani et al.'s 17% is a relative decrease, not percentage points. Che et al. report simulated rewards, and PPO did not outperform repeated rules. Tithi et al. is a preprint; means follow Table 2, whereas group counts differ between Tables 1 and 2 (total N=113 in both). BARS denotes a behaviorally anchored rating scale. An uncontrolled pre/post-test cannot establish causality on its own. Vanacore et al. report model-adjusted session effects, contingent on identification assumptions, in percentage points.
 
@@ -312,32 +312,32 @@ Entries follow the comparison tables of the paper. Years and descriptions are as
 
 #### Learning behavior and knowledge tracing data
 
-* **`ASSISTments`**, Knowledge state and response prediction. **`Web resource 2009–2010`**. [[Paper](https://sites.google.com/site/assistmentsdata/home/2009-2010-assistment-data/skill-builder-data-2009-2010)]
-* **`EdNet`**, Learning behavior and sequential prediction. **`AIED 2020`**. [[Paper](https://doi.org/10.1007/978-3-030-52240-7_13)]
-* **`XES3G5M`**, Knowledge tracing enhanced by semantics. **`NeurIPS 2023`**. [[Paper](https://doi.org/10.52202/075280-1429)]
-* **`OULAD`**, Course performance and behavior prediction. **`Scientific Data 2017`**. [[Paper](https://doi.org/10.1038/sdata.2017.171)]
-* **`MOOCCubeX`**, Learning resource and behavior modeling. **`CIKM 2021`**. [[Paper](https://doi.org/10.1145/3459637.3482010)]
-* **Duolingo SLAM**, Language learning and memory modeling. **`BEA Workshop 2018`**. [[Paper](https://doi.org/10.18653/v1/W18-0506)]
+* **`ASSISTments`**, Skill-builder Data 2009–2010. ASSISTments. **`Web resource 2009–2010`**. [[Paper](https://sites.google.com/site/assistmentsdata/home/2009-2010-assistment-data/skill-builder-data-2009-2010)]
+* **`EdNet`**, EdNet: A Large-Scale Hierarchical Dataset in Education. Youngduck Choi et al. **`AIED 2020`**. [[Paper](https://doi.org/10.1007/978-3-030-52240-7_13)]
+* **`XES3G5M`**, XES3G5M: A Knowledge Tracing Benchmark Dataset with Auxiliary Information. Zitao Liu et al. **`NeurIPS 2023`**. [[Paper](https://doi.org/10.52202/075280-1429)]
+* **`OULAD`**, Open University Learning Analytics dataset. Jakub Kuzilek et al. **`Scientific Data 2017`**. [[Paper](https://doi.org/10.1038/sdata.2017.171)]
+* **`MOOCCubeX`**, MOOCCubeX: A Large Knowledge-centered Repository for Adaptive Learning in MOOCs. Jifan Yu et al. **`CIKM 2021`**. [[Paper](https://doi.org/10.1145/3459637.3482010)]
+* **Duolingo SLAM**, Second Language Acquisition Modeling. Burr Settles et al. **`BEA Workshop 2018`**. [[Paper](https://doi.org/10.18653/v1/W18-0506)]
 
 #### Instructional dialogue and learning feedback data
 
-* **`MathDial`**, Teaching behavior and response generation. **`Findings of EMNLP 2023`**. [[Paper](https://doi.org/10.18653/v1/2023.findings-emnlp.372)]
-* **Eedi QATD-2k**, Student behavior and instructional interaction simulation. **`Hugging Face 2025`**. [[Paper](https://huggingface.co/datasets/Eedi/Question-Anchored-Tutoring-Dialogues-2k)]
-* **`ProgFeed`**, Prediction of post-feedback behavior. **`Proceedings of the Impactful and Responsible AI Systems for Education Workshop 2026`**. [[Paper](https://proceedings.mlr.press/v339/heickal26a.html)]
+* **`MathDial`**, MathDial: A Dialogue Tutoring Dataset with Rich Pedagogical Properties Grounded in Math Reasoning Problems. Jakub Macina et al. **`Findings of EMNLP 2023`**. [[Paper](https://doi.org/10.18653/v1/2023.findings-emnlp.372)]
+* **Eedi QATD-2k**, Question-Anchored-Tutoring-Dialogues-2k. Eedi. **`Hugging Face 2025`**. [[Paper](https://huggingface.co/datasets/Eedi/Question-Anchored-Tutoring-Dialogues-2k)]
+* **`ProgFeed`**, A Classroom Study of LLM-generated Feedback Intervention in Introductory Programming. Hasnain Heickal and Andrew Lan. **`Proceedings of the Impactful and Responsible AI Systems for Education Workshop 2026`**. [[Paper](https://proceedings.mlr.press/v339/heickal26a.html)]
 
 #### Instructional experimental data
 
-* **ASSISTments RCT**, Evaluation of intervention effects. **`L@S 2016`**. [[Paper](https://doi.org/10.1145/2876034.2893409)]
-* **`CausalML`**, prediction conditioned on actions. **`arXiv 2022`**. [[Paper](https://arxiv.org/abs/2208.12610)]
+* **ASSISTments RCT**, ASSISTments Dataset from Multiple Randomized Controlled Experiments. Douglas Selent et al. **`L@S 2016`**. [[Paper](https://doi.org/10.1145/2876034.2893409)]
+* **`CausalML`**, NeurIPS Competition Instructions and Guide: Causal Insights for Learning Paths in Education. Wenbo Gong et al. **`arXiv 2022`**. [[Paper](https://arxiv.org/abs/2208.12610)]
 
 #### Interactive tasks and execution environments
 
-* **`ScienceWorld`**, Sequential task simulation. **`EMNLP 2022`**. [[Paper](https://doi.org/10.18653/v1/2022.emnlp-main.775)]
-* **`DiscoveryWorld`**, Multi-step exploration and state prediction. **`NeurIPS 2024`**. [[Paper](https://doi.org/10.52202/079017-0324)]
-* **`InterCode`**, Program operations and outcome prediction. **`NeurIPS 2023`**. [[Paper](https://doi.org/10.52202/075280-1035)]
-* **`TutorGym`**, Interactive evaluation of teaching agents. **`AIED 2025`**. [[Paper](https://doi.org/10.1007/978-3-031-98420-4_26)]
-* **`GGBench`**, Multimodal reasoning in geometry. **`CVPR 2026`**. [[Paper](https://openaccess.thecvf.com/content/CVPR2026/html/Wei_GGBench_A_Geometric_Generative_Reasoning_Benchmark_for_Unified_Multimodal_Models_CVPR_2026_paper.html)]
-* **`GeoBuildBench`**, Executable geometric state verification. **`arXiv 2026`**. [[Paper](https://arxiv.org/abs/2605.13167)]
+* **`ScienceWorld`**, ScienceWorld: Is your Agent Smarter than a 5th Grader?. Ruoyao Wang et al. **`EMNLP 2022`**. [[Paper](https://doi.org/10.18653/v1/2022.emnlp-main.775)]
+* **`DiscoveryWorld`**, DiscoveryWorld: A Virtual Environment for Developing and Evaluating Automated Scientific Discovery Agents. Peter Jansen et al. **`NeurIPS 2024`**. [[Paper](https://doi.org/10.52202/079017-0324)]
+* **`InterCode`**, InterCode: Standardizing and Benchmarking Interactive Coding with Execution Feedback. John Yang et al. **`NeurIPS 2023`**. [[Paper](https://doi.org/10.52202/075280-1035)]
+* **`TutorGym`**, TutorGym: A Testbed for Evaluating AI Agents as Tutors and Students. Daniel Weitekamp et al. **`AIED 2025`**. [[Paper](https://doi.org/10.1007/978-3-031-98420-4_26)]
+* **`GGBench`**, GGBench: A Geometric Generative Reasoning Benchmark for Unified Multimodal Models. Jingxuan Wei et al. **`CVPR 2026`**. [[Paper](https://openaccess.thecvf.com/content/CVPR2026/html/Wei_GGBench_A_Geometric_Generative_Reasoning_Benchmark_for_Unified_Multimodal_Models_CVPR_2026_paper.html)]
+* **`GeoBuildBench`**, GeoBuildBench: A Benchmark for Interactive and Executable Geometry Construction from Natural Language. Jinwoong Kim et al. **`arXiv 2026`**. [[Paper](https://arxiv.org/abs/2605.13167)]
 
 > *Note.* Dataset scales are not directly comparable as data collection, public versions, and units of measurement differ. EdNet's size refers to KT4 action records. CausalML includes real and synthetic data of different kinds. MathDial student responses are simulated; outcomes in ScienceWorld and similar environments are not equivalent to actual learning gains.
 
@@ -385,7 +385,8 @@ If you find this survey useful, please cite:
   institution = {Qilu University of Technology (Shandong Academy of Sciences) and National Supercomputing Center in Jinan and University of Chinese Academy of Sciences and Tencent},
   type        = {Technical Report},
   year        = {2026},
-  month       = nov
+  month       = nov,
+  url         = {https://github.com/wxx827/EduWM}
 }
 ```
 
