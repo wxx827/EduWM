@@ -10,12 +10,12 @@ authors:
     given-names: Jingxuan
   - family-names: Zhu
     given-names: Junnan
+  - family-names: Wang
+    given-names: Jiaxing
   - family-names: Yu
     given-names: Bihui
   - family-names: Wu
     given-names: Xiaoming
-  - family-names: Wang
-    given-names: Jiaxing
   - family-names: Dai
     given-names: Xijun
   - family-names: Zou
@@ -57,12 +57,12 @@ preferred-citation:
       given-names: Jingxuan
     - family-names: Zhu
       given-names: Junnan
+    - family-names: Wang
+      given-names: Jiaxing
     - family-names: Yu
       given-names: Bihui
     - family-names: Wu
       given-names: Xiaoming
-    - family-names: Wang
-      given-names: Jiaxing
     - family-names: Dai
       given-names: Xijun
     - family-names: Zou
