@@ -1,6 +1,6 @@
 # References
 
-Numbered reference list of *World Models for Intelligent Education: Prediction, Simulation, and Decision-Making*, in the order of first citation. The numbers match those in Figure 2 of the paper. BibTeX records are in [data/references.bib](data/references.bib).
+Numbered reference list of *EduWM: Educational World Models for Prediction, Simulation, and Decision-Making*, in the order of first citation. The numbers match those in Figure 2 of the paper. BibTeX records are in [data/references.bib](data/references.bib).
 
 [1] [World Models](https://arxiv.org/abs/1803.10122). David Ha, Jürgen Schmidhuber. *arXiv*, 2018.  
 [2] [Learning Latent Dynamics for Planning from Pixels](https://proceedings.mlr.press/v97/hafner19a.html). Danijar Hafner et al. *ICML*, 2019.  

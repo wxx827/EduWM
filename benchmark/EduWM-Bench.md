@@ -1,7 +1,7 @@
 # EduWM-Bench
 
 EduWM-Bench (Educational World Model Benchmark) is the evaluation framework proposed in Section 6 of
-*World Models for Intelligent Education: Prediction, Simulation, and Decision-Making*. It defines four tasks that assess how a model represents future behavior, action
+*EduWM: Educational World Models for Prediction, Simulation, and Decision-Making*. It defines four tasks that assess how a model represents future behavior, action
 consequences, sequential dynamics, and the value of instructional actions. The four tasks are reported
 separately; high performance on one task does not imply the others.
 

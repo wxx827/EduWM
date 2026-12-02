@@ -1,9 +1,9 @@
 cff-version: 1.2.0
 message: If you use this survey, please cite it as below.
-title: "World Models for Intelligent Education: Prediction, Simulation, and Decision-Making"
+title: "EduWM: Educational World Models for Prediction, Simulation, and Decision-Making"
 type: report
 license: CC-BY-4.0
-repository-code: https://github.com/your-org/EduWM
+repository-code: https://github.com/wxx827/EduWM
 date-released: 2026-11-17
 authors:
   - family-names: Wei
@@ -22,6 +22,10 @@ authors:
     given-names: Mingqi
   - family-names: Tian
     given-names: Lixu
+  - family-names: Tan
+    given-names: Song
+  - family-names: Wang
+    given-names: Zhengyang
   - family-names: Liu
     given-names: Yuwen
   - family-names: Sun
@@ -40,13 +44,11 @@ authors:
     given-names: Yanghaoyu
   - family-names: Ji
     given-names: Ruolin
-  - family-names: Tan
-    given-names: Song
   - family-names: Kong
     given-names: Hanlin
 preferred-citation:
   type: report
-  title: "World Models for Intelligent Education: Prediction, Simulation, and Decision-Making"
+  title: "EduWM: Educational World Models for Prediction, Simulation, and Decision-Making"
   year: 2026
   institution:
     name: "Qilu University of Technology (Shandong Academy of Sciences); National Supercomputing Center in Jinan; University of Chinese Academy of Sciences; Tencent"
@@ -67,6 +69,10 @@ preferred-citation:
       given-names: Mingqi
     - family-names: Tian
       given-names: Lixu
+    - family-names: Tan
+      given-names: Song
+    - family-names: Wang
+      given-names: Zhengyang
     - family-names: Liu
       given-names: Yuwen
     - family-names: Sun
@@ -85,7 +91,5 @@ preferred-citation:
       given-names: Yanghaoyu
     - family-names: Ji
       given-names: Ruolin
-    - family-names: Tan
-      given-names: Song
     - family-names: Kong
       given-names: Hanlin
