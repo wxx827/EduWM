@@ -382,7 +382,7 @@ If you find this survey useful, please cite:
 ```bibtex
 @techreport{wei2026worldmodels,
   title       = {EduWM: Educational World Models for Prediction, Simulation, and Decision-Making},
-  author      = {Wei, Jingxuan and Zhu, Junnan and Wang, Jiaxing and Yu, Bihui and Wu, Xiaoming and Dai, Xijun and Zou, Mingqi and Tian, Lixu and Tan, Song and Wang, Zhengyang and Liu, Yuwen and Sun, Linzhuang and He, Honghao and Tan, Cheng and Li, Siyuan and Xu, Yuhang and Dong, Jie and Liao, Yanghaoyu and Ji, Ruolin and Kong, Hanlin},
+  author      = {Wei, Jingxuan and Zhu, Junnan and Yu, Bihui and Wu, Xiaoming and Wang, Jiaxing and Dai, Xijun and Zou, Mingqi and Tian, Lixu and Tan, Song and Wang, Zhengyang and Liu, Yuwen and Sun, Linzhuang and He, Honghao and Tan, Cheng and Li, Siyuan and Xu, Yuhang and Dong, Jie and Liao, Yanghaoyu and Ji, Ruolin and Kong, Hanlin},
   institution = {Qilu University of Technology (Shandong Academy of Sciences) and National Supercomputing Center in Jinan and University of Chinese Academy of Sciences and Tencent},
   type        = {Technical Report},
   year        = {2026},
