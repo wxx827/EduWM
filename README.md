@@ -57,7 +57,7 @@ paper/        PDF of the technical report
 figures/      figures of the paper
 benchmark/    EduWM-Bench task definitions, metrics and reporting requirements
 data/         machine-readable versions of the tables (CSV) and references.bib
-REFERENCES.md numbered reference list of the paper (126 works)
+REFERENCES.md numbered reference list of the paper and contributed additions
 CITATIONS.md  BibTeX record for each surveyed paper
 ```
 
@@ -206,6 +206,7 @@ Entries follow the comparison tables of the paper. Years and descriptions are as
 * **Be My Mate**, Be My Mate: Simulating Virtual Students for collaboration using Large Language Models. Sergi Solera-Monforte et al. **`INLG (Demo) 2024`**. [[Paper](https://doi.org/10.18653/v1/2024.inlg-demos.1)] [[BibTeX](CITATIONS.md#cite-solera2024bemymate)]
 * **`PEERS`**, Foundations of PEERS: Assessing LLM Role Performance in Educational Simulations. Jasper Meynard Arana et al. **`ACL (SRW) 2025`**. [[Paper](https://doi.org/10.18653/v1/2025.acl-srw.66)] [[BibTeX](CITATIONS.md#cite-arana2025peers)]
 * **`AgentSchool`**, AgentSchool: An LLM-Powered Multi-Agent Simulation for Education. Yulei Ye et al. **`arXiv 2026`**. [[Paper](https://arxiv.org/abs/2605.30144)] [[BibTeX](CITATIONS.md#cite-ye2026agentschool)]
+* **`EduMirror`**, EduMirror: Modeling Educational Social Dynamics with Value-driven Multi-agent Simulation. Jingzhe Lin et al. **`ICML 2026`**. [[Paper](https://arxiv.org/abs/2606.07948)] [[BibTeX](CITATIONS.md#cite-lin2026edumirror)]
 * **Hao et al.**, Mapping student-AI interaction dynamics in multi-agent learning environments: Supporting personalized learning and reducing performance gaps. Zhanxin Hao et al. **`Computers & Education 2026`**. [[Paper](https://doi.org/10.1016/j.compedu.2025.105472)] [[BibTeX](CITATIONS.md#cite-hao2026mapping)]
 
 #### Teacher training and instructional evaluation

@@ -2041,3 +2041,20 @@ One BibTeX record for each surveyed paper. The [[BibTeX]] link after [[Paper]] i
   url={https://proceedings.mlr.press/v48/jiang16.html}
 }
 ```
+
+<a id="cite-lin2026edumirror"></a>
+
+## lin2026edumirror
+
+```bibtex
+@inproceedings{lin2026edumirror,
+  title={{EduMirror}: Modeling Educational Social Dynamics with Value-driven Multi-agent Simulation},
+  author={Jingzhe Lin and Hengbin Yu and Yongdan Zeng and Fangwei Zhong},
+  booktitle={International Conference on Machine Learning},
+  year={2026},
+  eprint={2606.07948},
+  archivePrefix={arXiv},
+  primaryClass={cs.MA},
+  url={https://arxiv.org/abs/2606.07948}
+}
+```

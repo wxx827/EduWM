@@ -125,3 +125,4 @@ ref_no,bibtex_key,title,authors,year,venue,entry_type,url,tables
 124,li2026civworldbench,CivWorldBench: Evaluating Language World Models in Structured Multi-Agent Sandbox Worlds,Ang Li; Haofei Yu; Zhengwei Tao; Liang Chen; Kuan Li; Miaomiao Li; Chenran Cai; Bin Liang; Jiaxuan You; Kam-Fai Wong,2026,arXiv,misc,https://arxiv.org/abs/2610.16450,
 125,guo2017calibration,On Calibration of Modern Neural Networks,Chuan Guo; Geoff Pleiss; Yu Sun; Kilian Q. Weinberger,2017,ICML,inproceedings,https://proceedings.mlr.press/v70/guo17a.html,
 126,jiang2016doubly,Doubly Robust Off-policy Value Evaluation for Reinforcement Learning,Nan Jiang; Lihong Li,2016,ICML,inproceedings,https://proceedings.mlr.press/v48/jiang16.html,
+127,lin2026edumirror,EduMirror: Modeling Educational Social Dynamics with Value-driven Multi-agent Simulation,Jingzhe Lin; Hengbin Yu; Yongdan Zeng; Fangwei Zhong,2026,ICML,inproceedings,https://arxiv.org/abs/2606.07948,classroom_simulation
