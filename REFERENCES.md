@@ -128,3 +128,9 @@ Numbered reference list of *EduWM: Educational World Models for Prediction, Simu
 [124] [CivWorldBench: Evaluating Language World Models in Structured Multi-Agent Sandbox Worlds](https://arxiv.org/abs/2610.16450). Ang Li et al. *arXiv*, 2026.  
 [125] [On Calibration of Modern Neural Networks](https://proceedings.mlr.press/v70/guo17a.html). Chuan Guo et al. *ICML*, 2017.  
 [126] [Doubly Robust Off-policy Value Evaluation for Reinforcement Learning](https://proceedings.mlr.press/v48/jiang16.html). Nan Jiang, Lihong Li. *ICML*, 2016.  
+
+## Contributed additions
+
+The following entries supplement the original report; existing reference numbers are unchanged.
+
+[127] [EduMirror: Modeling Educational Social Dynamics with Value-driven Multi-agent Simulation](https://arxiv.org/abs/2606.07948). Jingzhe Lin, Hengbin Yu, Yongdan Zeng, Fangwei Zhong. *ICML*, 2026.
