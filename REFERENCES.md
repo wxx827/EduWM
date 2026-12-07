@@ -2,13 +2,13 @@
 
 Numbered reference list of *EduWM: Educational World Models for Prediction, Simulation, and Decision-Making*, in the order of first citation. The numbers match those in Figure 2 of the paper. BibTeX records are in [data/references.bib](data/references.bib).
 
-[1] [World Models](https://arxiv.org/abs/1803.10122). David Ha, Jürgen Schmidhuber. *arXiv*, 2018.  
+[1] [World Models](https://doi.org/10.5281/ZENODO.1207631). David Ha, Jürgen Schmidhuber. *Web resource*, 2018.  
 [2] [Learning Latent Dynamics for Planning from Pixels](https://proceedings.mlr.press/v97/hafner19a.html). Danijar Hafner et al. *ICML*, 2019.  
 [3] [Dream to Control: Learning Behaviors by Latent Imagination](https://openreview.net/forum?id=S1lOTC4tDS). Danijar Hafner et al. *ICLR*, 2020.  
 [4] [Mastering Atari, Go, chess and shogi by planning with a learned model](https://doi.org/10.1038/s41586-020-03051-4). Julian Schrittwieser et al. *Nature*, 2020.  
 [5] [Mastering diverse control tasks through world models](https://doi.org/10.1038/s41586-025-08744-2). Danijar Hafner et al. *Nature*, 2025.  
 [6] [Genie: Generative Interactive Environments](https://proceedings.mlr.press/v235/bruce24a.html). Jake Bruce et al. *ICML*, 2024.  
-[7] [V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning](https://arxiv.org/abs/2506.09985). Mahmoud Assran et al. *arXiv*, 2025.  
+[7] [V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning](https://arxiv.org/abs/2506.09985). Mido Assran et al. *arXiv*, 2025.  
 [8] [Understanding World or Predicting Future? A Comprehensive Survey of World Models](https://doi.org/10.1145/3746449). Jingtao Ding et al. *ACM Computing Surveys*, 2025.  
 [9] [World model for robot learning: A comprehensive survey](https://doi.org/10.1177/02783649261488980). Bohan Hou et al. *The International Journal of Robotics Research*, 2026.  
 [10] [Knowledge tracing: Modeling the acquisition of procedural knowledge](https://doi.org/10.1007/BF01099821). Albert T. Corbett, John R. Anderson. *UMUAI*, 1994.  
@@ -18,8 +18,8 @@ Numbered reference list of *EduWM: Educational World Models for Prediction, Simu
 [14] [Teaching the Teacher: Tutoring SimStudent Leads to More Effective Cognitive Tutor Authoring](https://doi.org/10.1007/s40593-014-0020-1). Noboru Matsuda, William W. Cohen, Kenneth R. Koedinger. *IJAIED*, 2015.  
 [15] [Simulating Classroom Education with LLM-Empowered Agents](https://doi.org/10.18653/v1/2025.naacl-long.520). Zheyuan Zhang et al. *NAACL*, 2025.  
 [16] [StudentSim: Training LLM-based Student Simulators](https://arxiv.org/abs/2609.01591). Ke Yang et al. *arXiv*, 2026.  
-[17] [Geoint-R1: Formalizing Multimodal Geometric Reasoning with Dynamic Auxiliary Constructions](https://openaccess.thecvf.com/content/CVPR2026/html/Wei_Geoint-R1_Formalizing_Multimodal_Geometric_Reasoning_with_Dynamic_Auxiliary_Constructions_CVPR_2026_paper.html). Jingxuan Wei et al. *CVPR*, 2026.  
-[18] [GGBench: A Geometric Generative Reasoning Benchmark for Unified Multimodal Models](https://openaccess.thecvf.com/content/CVPR2026/html/Wei_GGBench_A_Geometric_Generative_Reasoning_Benchmark_for_Unified_Multimodal_Models_CVPR_2026_paper.html). Jingxuan Wei et al. *CVPR*, 2026.  
+[17] Geoint-R1: Formalizing Multimodal Geometric Reasoning with Dynamic Auxiliary Constructions. Jingxuan Wei et al. *CVPR*, 2026.  
+[18] GGBench: A Geometric Generative Reasoning Benchmark for Unified Multimodal Models. Jingxuan Wei et al. *CVPR*, 2026.  
 [19] [pyKT: A Python Library to Benchmark Deep Learning based Knowledge Tracing Models](https://doi.org/10.52202/068431-1347). Zitao Liu et al. *NeurIPS*, 2022.  
 [20] [Simulated Students in Tutoring Dialogues: Substance or Illusion?](https://doi.org/10.18653/v1/2026.acl-long.1960). Alexander Scarlatos et al. *ACL*, 2026.  
 [21] [Neural Cognitive Diagnosis for Intelligent Education Systems](https://doi.org/10.1609/aaai.v34i04.6080). Fei Wang et al. *AAAI*, 2020.  
@@ -49,14 +49,14 @@ Numbered reference list of *EduWM: Educational World Models for Prediction, Simu
 [45] [Learning Process-consistent Knowledge Tracing](https://doi.org/10.1145/3447548.3467237). Shuanghong Shen et al. *KDD*, 2021.  
 [46] [Rethinking and Improving Student Learning and Forgetting Processes for Attention based Knowledge Tracing Models](https://doi.org/10.1609/aaai.v39i27.34998). Youheng Bai et al. *AAAI*, 2025.  
 [47] [KVFKT: A New Horizon in Knowledge Tracing with Attention-Based Embedding and Forgetting Curve Integration](https://aclanthology.org/2025.coling-main.297/). Quanlong Guan et al. *COLING*, 2025.  
-[48] [Dynamic computational tracking of learners' knowledge states based on the cognitive diagnostic model](https://doi.org/10.1007/s41237-026-00300-0). Yoshimasa Tawatsuji, Sho Yamamoto. *Behaviormetrika*, 2026.  
+[48] [Dynamic computational tracking of learners’ knowledge states based on the cognitive diagnostic model](https://doi.org/10.1007/s41237-026-00300-0). Yoshimasa Tawatsuji, Sho Yamamoto. *Behaviormetrika*, 2026.  
 [49] [Is there a better way to forget? Modelling memory decay in deep knowledge tracing](https://doi.org/10.1016/j.knosys.2025.114884). Alyssa Sha, Zhenhui Gu, Bernardo Pereira Nunes. *Knowledge-Based Systems*, 2026.  
 [50] [Capturing Session-to-Session Dynamics of Learning and Forgetting: Testing the Limits of Knowledge Tracing Models](https://doi.org/10.1007/s40593-025-00508-3). Brendan A. Schuetze, Veronica X. Yan, Paulo F. Carvalho. *IJAIED*, 2025.  
 [51] [Reinforcement learning tutor better supported lower performers in a math task](https://doi.org/10.1007/s10994-023-06423-9). Sherry Ruan et al. *Machine Learning*, 2024.  
 [52] [UniGeo: Unifying Geometry Logical Reasoning via Reformulating Mathematical Expression](https://doi.org/10.18653/v1/2022.emnlp-main.218). Jiaqi Chen et al. *EMNLP*, 2022.  
 [53] [Beyond Lines and Circles: Unveiling the Geometric Reasoning Gap in Large Language Models](https://doi.org/10.18653/v1/2024.findings-emnlp.360). Spyridon Mouselinos, Henryk Michalewski, Mateusz Malinowski. *Findings of EMNLP*, 2024.  
 [54] [GeoBuildBench: A Benchmark for Interactive and Executable Geometry Construction from Natural Language](https://arxiv.org/abs/2605.13167). Jinwoong Kim, Rui Yang, Huishuai Zhang. *arXiv*, 2026.  
-[55] [Construct or Command? Pedagogical Decision Making in GeoGebra Created versus AI-Generated Dynamic Applets](https://ictmt17.org.uk/access-to-smp/). Donglin Li, Alison Clark-Wilson, Nicola Bretscher. *ICTMT*, 2026.  
+[55] [Construct or command? Pedagogical decision making in Geogebra versus AI-generated dynamic applets](https://ictmt17.org.uk/access-to-smp/). Donglin Li, Alison Clark-Wilson, Nicola Bretscher. *ICTMT*, 2026.  
 [56] [DiscoveryWorld: A Virtual Environment for Developing and Evaluating Automated Scientific Discovery Agents](https://doi.org/10.52202/079017-0324). Peter Jansen et al. *NeurIPS*, 2024.  
 [57] [InterCode: Standardizing and Benchmarking Interactive Coding with Execution Feedback](https://doi.org/10.52202/075280-1035). John Yang et al. *NeurIPS*, 2023.  
 [58] [A Classroom Study of LLM-generated Feedback Intervention in Introductory Programming](https://proceedings.mlr.press/v339/heickal26a.html). Hasnain Heickal, Andrew Lan. *Proceedings of the Impactful and Responsible AI Systems for Education Workshop*, 2026.  
@@ -70,16 +70,16 @@ Numbered reference list of *EduWM: Educational World Models for Prediction, Simu
 [66] [One LLM Does Not Simulate All Students: Ability-Aware Student Simulation via Cognitive Diagnosis Guided LLM Assignment](https://doi.org/10.18653/v1/2026.findings-acl.302). Huixing Que et al. *Findings of ACL*, 2026.  
 [67] [HACHIMI-II: From Role-Play to Learner Behavior Modeling for Faithful Student Simulation](https://arxiv.org/abs/2610.19654). Yilin Jiang et al. *arXiv*, 2026.  
 [68] [CPT-Agent: A Cognitive Process Theory-driven Framework for Student Simulation in Writing Development](https://doi.org/10.18653/v1/2026.acl-long.846). Yuhan Chen et al. *ACL*, 2026.  
-[69] [Exploring the Capacity of Large Language Models to Simulate Students' Scientific Thinking: Insights for Responsive Teaching](https://doi.org/10.1007/s10956-026-10333-5). Ha Nguyen, Jie Cao. *Journal of Science Education and Technology*, 2026.  
+[69] [Exploring the Capacity of Large Language Models to Simulate Students’ Scientific Thinking: Insights for Responsive Teaching](https://doi.org/10.1007/s10956-026-10333-5). Ha Nguyen, Jie Cao. *Journal of Science Education and Technology*, 2026.  
 [70] [From MOOC to MAIC: Reimagine Online Teaching and Learning Through LLM-Driven Agents](https://doi.org/10.1007/s11390-025-6000-0). Ji-Fan Yu et al. *Journal of Computer Science and Technology*, 2026.  
 [71] [SAGE: A Compositional Multi-Agent LLM Framework with Pedagogical Reasoning for Structured Collaborative Problem Solving](https://doi.org/10.1609/aaai.v40i48.42120). Van-Khanh Tran, Van-Khai Dang, Duc-Huy Nguyen. *AAAI*, 2026.  
 [72] [Be My Mate: Simulating Virtual Students for collaboration using Large Language Models](https://doi.org/10.18653/v1/2024.inlg-demos.1). Sergi Solera-Monforte, Pablo Arnau-González, Miguel Arevalillo-Herráez. *INLG (Demo)*, 2024.  
 [73] [Foundations of PEERS: Assessing LLM Role Performance in Educational Simulations](https://doi.org/10.18653/v1/2025.acl-srw.66). Jasper Meynard Arana et al. *ACL (SRW)*, 2025.  
 [74] [Mapping student-AI interaction dynamics in multi-agent learning environments: Supporting personalized learning and reducing performance gaps](https://doi.org/10.1016/j.compedu.2025.105472). Zhanxin Hao et al. *Computers & Education*, 2026.  
 [75] [SENEM-AI: Leveraging LLMs for student behavior simulation in virtual learning environments](https://doi.org/10.1016/j.softx.2025.102278). Viviana Pentangelo et al. *SoftwareX*, 2025.  
-[76] [AI-ClassSims: Multi-Agent LLM Classroom Simulation with Real-Time Feedback for Teacher Training](https://doi.org/10.1109/ietc69527.2026.11568604). Majid Memari, Krista Ruggles. *IETC*, 2026.  
+[76] [AI-ClassSims: Multi-Agent LLM Classroom Simulation with Real-Time Feedback for Teacher Training](https://doi.org/10.1109/IETC69527.2026.11568604). Majid Memari, Krista Ruggles. *IETC*, 2026.  
 [77] [From Prompting to Scaffolding: Divergent Human–AI Interaction Pathways of Pre-Service Teachers in Multi-Agent Micro-Teaching Simulation (MAMS)](https://doi.org/10.1177/07356331261494349). Ruiqing Du et al. *Journal of Educational Computing Research*, 2026.  
-[78] [Investigating preservice teachers' emotions and dialogic teaching practices in simulation-based learning with artificial intelligence-powered virtual student agents](https://doi.org/10.1016/j.learninstruc.2026.102381). Chih-Pu Dai et al. *Learning and Instruction*, 2026.  
+[78] [Investigating preservice teachers’ emotions and dialogic teaching practices in simulation-based learning with artificial intelligence-powered virtual student agents](https://doi.org/10.1016/j.learninstruc.2026.102381). Chih-Pu Dai et al. *Learning and Instruction*, 2026.  
 [79] [EducationQ: Evaluating LLMs' Teaching Capabilities Through Multi-Agent Dialogue Framework](https://doi.org/10.18653/v1/2025.acl-long.1576). Yao Shi, Rongkeng Liang, Yong Xu. *ACL*, 2025.  
 [80] [From Problem-Solving to Teaching Problem-Solving: Aligning LLMs with Pedagogy using Reinforcement Learning](https://doi.org/10.18653/v1/2025.emnlp-main.15). David Dinucu-Jianu et al. *EMNLP*, 2025.  
 [81] [A simulation framework for benchmarking reinforcement learning policies in adaptive mock-interview tutoring](https://doi.org/10.1016/j.simpat.2026.103316). Shilpa Kadam et al. *Simulation Modelling Practice and Theory*, 2026.  
@@ -88,7 +88,7 @@ Numbered reference list of *EduWM: Educational World Models for Prediction, Simu
 [84] [Measuring Simulation Fidelity via Statistical Detectability: A Diagnostic Framework for AI-Generated Tutoring Conversations](https://doi.org/10.1145/3774398.3811608). Michael Ion, Kevyn Collins-Thompson. *L@S*, 2026.  
 [85] [How Real Is AI Tutoring? Comparing Simulated and Human Dialogues in One-on-One Instruction](https://doi.org/10.58459/icce.2025.6066). Ruijia Li et al. *ICCE*, 2025.  
 [86] [A Bayesian Approach to Inferring Prerequisite Structures and Topic Difficulty in Language Learning](https://doi.org/10.18653/v1/2025.bea-1.53). Anh-Duc Vu et al. *BEA Workshop*, 2025.  
-[87] [EduPlanner: LLM-Based Multiagent Systems for Customized and Intelligent Instructional Design](https://doi.org/10.1109/tlt.2025.3561332). Xueqiao Zhang et al. *IEEE TLT*, 2025.  
+[87] [EduPlanner: LLM-Based Multiagent Systems for Customized and Intelligent Instructional Design](https://doi.org/10.1109/TLT.2025.3561332). Xueqiao Zhang et al. *IEEE TLT*, 2025.  
 [88] [Personalized Learning Path Planning through Goal-Driven Learner State Modeling](https://doi.org/10.1145/3774904.3792245). Joy Jia Yin Lim et al. *WWW*, 2026.  
 [89] [LearnerCoMPASS: Intelligent Tutoring System with Dynamic Cognitive Diagnosis and Multi-Model Path Planning](https://doi.org/10.18653/v1/2026.acl-long.408). Ziji Sheng et al. *ACL*, 2026.  
 [90] [LLM-Based Student Plan Generation for Adaptive Scaffolding in Game-Based Learning Environments](https://doi.org/10.1007/s40593-024-00421-1). Alex Goslen et al. *IJAIED*, 2025.  
@@ -98,15 +98,15 @@ Numbered reference list of *EduWM: Educational World Models for Prediction, Simu
 [94] [How Much Training is Needed? Reducing Training Time using Deep Reinforcement Learning in an Intelligent Tutor](https://doi.org/10.5281/zenodo.12729806). Nazia Alam et al. *EDM*, 2024.  
 [95] [Doubly constrained offline reinforcement learning for learning path recommendation](https://doi.org/10.1016/j.knosys.2023.111242). Yue Yun et al. *Knowledge-Based Systems*, 2024.  
 [96] [Get a Head Start: On-Demand Pedagogical Policy Selection in Intelligent Tutoring](https://doi.org/10.1609/aaai.v38i11.29102). Ge Gao, Xi Yang, Min Chi. *AAAI*, 2024.  
-[97] [The necessity of multimodal feedback for learning effective pedagogical policies with reinforcement learning](https://doi.org/10.1038/s41598-025-29892-5). Lingxuan Che et al. *Scientific Reports*, 2026.  
+[97] [The necessity of multimodal feedback for learning effective pedagogical policies with reinforcement learning](https://doi.org/10.1038/s41598-025-29892-5). Lingxuan Che et al. *Scientific Reports*, 2025.  
 [98] [PEARL: Training Socratic Tutors with Pedagogically Aligned Reinforcement Learning](https://arxiv.org/abs/2605.29582). Qikai Chang et al. *arXiv*, 2026.  
 [99] [The Assistance Dilemma: Learning to Teach via Multi-Turn Reinforcement Learning](https://arxiv.org/abs/2610.06446). Jakub Macina, Manu Kapur, Mrinmaya Sachan. *arXiv*, 2026.  
 [100] [Using a Randomized Experiment to Compare Mastery Learning Thresholds](https://doi.org/10.5281/zenodo.15698758). Jeffrey Matayoshi et al. *JEDM*, 2025.  
 [101] [Adaptive Scaffolding for Cognitive Engagement in an Intelligent Tutoring System](https://arxiv.org/abs/2602.07308). Sutapa Dey Tithi et al. *arXiv*, 2026.  
-[102] [An Interpretable Closed-Loop Intelligent Tutoring System for Multimodal Affective Feedback in Asynchronous Presentation Training](https://doi.org/10.1109/tlt.2026.3693864). Hung-Yue Suen, Kuo-En Hung. *IEEE TLT*, 2026.  
+[102] [An Interpretable Closed-Loop Intelligent Tutoring System for Multimodal Affective Feedback in Asynchronous Presentation Training](https://doi.org/10.1109/TLT.2026.3693864). Hung-Yue Suen, Kuo-En Hung. *IEEE TLT*, 2026.  
 [103] [GPT-4 as a Homework Tutor Can Improve Student Engagement and Learning Outcomes](https://doi.org/10.18653/v1/2025.acl-long.1502). Alessandro Vanzo, Sankalan Pal Chowdhury, Mrinmaya Sachan. *ACL*, 2025.  
 [104] [Effectiveness of adaptive versus non-adaptive intelligent tutoring systems in early primary mathematics](https://doi.org/10.1016/j.caeo.2026.100420). Leonie Sibley, Tobias Berner, Thomas Schmalfeldt. *Computers and Education Open*, 2026.  
-[105] [Tutor CoPilot: A Human-AI Approach for Scaling Real-Time Expertise](https://arxiv.org/abs/2410.03017v3). Rose E. Wang et al. *arXiv*, 2026.  
+[105] [Tutor CoPilot: A Human-AI Approach for Scaling Real-Time Expertise](https://arxiv.org/abs/2410.03017). Rose E. Wang et al. *arXiv*, 2026.  
 [106] [AI tutoring outperforms in-class active learning: an RCT introducing a novel research-based design in an authentic educational setting](https://doi.org/10.1038/s41598-025-97652-6). Greg Kestin et al. *Scientific Reports*, 2025.  
 [107] [Generative AI without guardrails can harm learning: Evidence from high school mathematics](https://doi.org/10.1073/pnas.2422633122). Hamsa Bastani et al. *PNAS*, 2025.  
 [108] [Value-sensitive design in action: Designing student-centered intelligent tutoring systems with community college students and instructors](https://doi.org/10.1016/j.caeai.2026.100560). Eunhye Grace Ko, Joan E. Hughes. *Computers and Education: Artificial Intelligence*, 2026.  
@@ -123,8 +123,9 @@ Numbered reference list of *EduWM: Educational World Models for Prediction, Simu
 [119] [ASSISTments Dataset from Multiple Randomized Controlled Experiments](https://doi.org/10.1145/2876034.2893409). Douglas Selent, Thanaporn Patikorn, Neil Heffernan. *L@S*, 2016.  
 [120] [NeurIPS Competition Instructions and Guide: Causal Insights for Learning Paths in Education](https://arxiv.org/abs/2208.12610). Wenbo Gong et al. *arXiv*, 2022.  
 [121] [E-TRIALS: Empowering Data-Driven Decisions to Enhance Computer-Based Learning Platforms](https://arxiv.org/abs/2502.10545). Abubakir Siedahmed et al. *arXiv*, 2025.  
-[122] [WorldModelBench: Judging Video Generation Models As World Models](https://doi.org/10.52202/085713-1834). Dacheng Li et al. *NeurIPS*, 2025.  
-[123] [Benchmarking World-Model Learning with Environment-Level Queries](https://proceedings.mlr.press/v306/warrier26a.html). Archana Warrier et al. *ICML*, 2026.  
-[124] [CivWorldBench: Evaluating Language World Models in Structured Multi-Agent Sandbox Worlds](https://arxiv.org/abs/2610.16450). Ang Li et al. *arXiv*, 2026.  
-[125] [On Calibration of Modern Neural Networks](https://proceedings.mlr.press/v70/guo17a.html). Chuan Guo et al. *ICML*, 2017.  
-[126] [Doubly Robust Off-policy Value Evaluation for Reinforcement Learning](https://proceedings.mlr.press/v48/jiang16.html). Nan Jiang, Lihong Li. *ICML*, 2016.  
+[122] [Are Agents Ready to Teach? A Multi-Stage Benchmark for Real-World Teaching Workflows](https://arxiv.org/abs/2605.14322). Zixin Chen et al. *arXiv*, 2026.  
+[123] [WorldModelBench: Judging Video Generation Models As World Models](https://doi.org/10.52202/085713-1834). Dacheng Li et al. *NeurIPS*, 2025.  
+[124] [Benchmarking World-Model Learning with Environment-Level Queries](https://proceedings.mlr.press/v306/warrier26a.html). Archana Warrier et al. *ICML*, 2026.  
+[125] [CivWorldBench: Evaluating Language World Models in Structured Multi-Agent Sandbox Worlds](https://arxiv.org/abs/2610.16450). Ang Li et al. *arXiv*, 2026.  
+[126] [On Calibration of Modern Neural Networks](https://proceedings.mlr.press/v70/guo17a.html). Chuan Guo et al. *ICML*, 2017.  
+[127] [Doubly Robust Off-policy Value Evaluation for Reinforcement Learning](https://proceedings.mlr.press/v48/jiang16.html). Nan Jiang, Lihong Li. *ICML*, 2016.  

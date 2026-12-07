@@ -4,7 +4,7 @@ title: "EduWM: Educational World Models for Prediction, Simulation, and Decision
 type: report
 license: CC-BY-4.0
 repository-code: https://github.com/wxx827/EduWM
-date-released: 2026-11-17
+date-released: 2026-12-07
 authors:
   - family-names: Wei
     given-names: Jingxuan
@@ -46,6 +46,8 @@ authors:
     given-names: Ruolin
   - family-names: Kong
     given-names: Hanlin
+  - family-names: Liang
+    given-names: Daojun
 preferred-citation:
   type: report
   title: "EduWM: Educational World Models for Prediction, Simulation, and Decision-Making"
@@ -93,3 +95,5 @@ preferred-citation:
       given-names: Ruolin
     - family-names: Kong
       given-names: Hanlin
+    - family-names: Liang
+      given-names: Daojun

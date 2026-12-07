@@ -5,8 +5,9 @@ EduWM-Bench (Educational World Model Benchmark) is the evaluation framework prop
 consequences, sequential dynamics, and the value of instructional actions. The four tasks are reported
 separately; high performance on one task does not imply the others.
 
-> Status: EduWM-Bench is a task and protocol definition. Reference implementations, data splits and
-> baseline results have not been released yet.
+> Status: Section 7 of the technical report evaluates 21 model configurations across four public
+> educational datasets (ASSISTments 09-10, ProgFeed, Eedi QATD-2k paired with MathDial, and
+> ASSISTments RCT) under the EduWM-Bench protocol.
 
 ![EduWM-Bench](../figures/fig_eduwm_bench.jpg)
 
@@ -40,7 +41,7 @@ own policy.
 | Response prediction (R) | Learning histories; items; task conditions | Response probability; specific answers; errors | Learners' actual subsequent responses | ASSISTments; EdNet; XES3G5M; Eedi |
 | Action-conditioned prediction (A) | Historical information; instructional actions or task operations; time intervals | Post-action responses or states | Outcomes of observed actions; controlled execution or intervention references | ProgFeed; ASSISTments RCT; CausalML; executable environments |
 | Multi-step dynamic simulation (T) | Initial state; action sequence; temporal conditions | Sequential states and behavioral trajectories | Reference trajectories; state constraints; sequential consistency | InterCode; ScienceWorld; DiscoveryWorld; controlled synthetic data |
-| Decision value (D) | Learning states; candidate actions; instructional objectives | Teaching policy or action sequence | Independent simulation, reliable off-policy evaluation, or teaching experiments | Controlled simulators; data from instructional experiments with appropriate conditions |
+| Decision value (D) | Learning states; candidate actions; instructional objectives | Instructional policy or action sequence | Independent simulation, reliable off-policy evaluation, or teaching experiments | Controlled simulators; data from instructional experiments with appropriate conditions |
 
 > *Note.* Evaluation conditions differ across tasks. Listed resources provide a research basis but do not necessarily support every metric directly. In executable tasks, D primarily measures task-policy value, not real instructional effectiveness.
 
